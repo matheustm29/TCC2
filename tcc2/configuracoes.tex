@@ -201,3 +201,31 @@
 \AtBeginDocument{%
   \renewcommand{\xmakefirstuc}[1]{#1}%
 }
+
+%% ####################################################
+%% Lista de listagens de código
+%%
+%% A classe já define o float `sourcecode` (\sourcecodename = "Listagem") e a
+%% lista correspondente. O que falta é alinhar a lista ao padrão da Lista de
+%% Figuras, e é isso que se faz aqui, sem tocar em utfpr.cls:
+%%
+%%   * o título passa de "Listagem de Códigos Fonte" para "Lista de Listagens",
+%%     na mesma construção de "Figura" -> "Lista de Figuras";
+%%   * o separador entre o número e o texto passa de "\hfill--\hfill", que
+%%     espalha o traço pela linha inteira, para o "~~--~~" usado nas figuras e
+%%     nas tabelas;
+%%   * o espaçamento entre linhas passa de 1,5 para 1, como nas outras listas.
+%%
+%% O nome é definido pela classe dentro de \AtBeginDocument, então a troca
+%% precisa acontecer em um gancho posterior, e não no preâmbulo.
+\AtBeginDocument{%
+  \renewcommand{\listofsourcecodesname}{Lista de Listagens}%
+}
+\renewcommand*{\cftsourcecodeaftersnum}{~~--~~}
+\renewcommand{\incluirlistadecodigosfonte}{%
+  \pdfbookmark[0]{\listofsourcecodesname}{loc}%
+  \begin{Spacing}{1}%
+    \listofsourcecodes*%
+  \end{Spacing}%
+  \cleardoublepage%
+}
