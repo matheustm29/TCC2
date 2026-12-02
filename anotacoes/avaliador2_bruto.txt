@@ -1,0 +1,57 @@
+### sugestoes.pdf  (53 paginas)
+
+[  1] p.4  FreeText
+      NOTA  : ---------------
+
+[  2] p.4  FreeText
+      NOTA  : superior
+
+[  3] p.4  FreeText
+      NOTA  : inferior
+
+[  4] p.11  FreeText
+      NOTA  : Ver a citação PREMIER LEAGUE, 2024
+
+[  5] p.14  FreeText
+      NOTA  : Clubes com menor torcida
+
+[  6] p.16  FreeText
+      NOTA  : Revisar essa frase=========>
+
+[  7] p.17  FreeText
+      NOTA  : Após a implantaçãpo, o ciclo termina?
+
+[  8] p.19  FreeText
+      NOTA  : ataque do mandante e defesa do visitante
+
+[  9] p.23  FreeText
+      NOTA  : df = dataframe?
+
+[ 10] p.24  FreeText
+      NOTA  : Margens da tabela
+
+[ 11] p.34  FreeText
+      NOTA  : Uma temporada?
+
+[ 12] p.35  FreeText
+      NOTA  : Por que 3190?
+
+[ 13] p.35  FreeText
+      NOTA  : Resultados iguais?
+
+[ 14] p.38  FreeText
+      NOTA  : Manchester City?
+
+[ 15] p.38  FreeText
+      NOTA  : Este outlier
+
+[ 16] p.39  FreeText
+      NOTA  : Investimentos dos clubes Lesões Transferências Eventos climáticos
+
+[ 17] p.40  FreeText
+      NOTA  : Quando o VAR passou a ser adotado?
+
+[ 18] p.46  FreeText
+      NOTA  : Por que esse comportamento?
+
+TOTAL: 18

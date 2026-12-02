@@ -1,0 +1,441 @@
+### anotado_feitosa.pdf  (53 paginas)
+
+[  1] p.2  Highlight
+      TRECHO: «Prof.»
+      NOTA  : Prof. Me.
+
+[  2] p.4  Highlight
+      TRECHO: «por cento»
+      NOTA  : %
+
+[  3] p.4  Highlight
+      TRECHO: «por cento»
+      NOTA  : %
+
+[  4] p.4  Highlight
+      NOTA  : pode indicar texto gerado por IA, evite
+
+[  5] p.4  Text
+      NOTA  : inclua também a citação de outros assuntos que constam do documento, como a revisão da literatura, o resumo tem que dar uma visão geral de todo o documento, não apenas dos resultados alcançados.
+
+[  6] p.5  Text
+      NOTA  : corrigir o abstract de acordo com o novo resumo
+
+[  7] p.11  Highlight
+      TRECHO: «única alteração do período.»
+      NOTA  : e quais foram as outras? cabe citá-las aqui
+
+[  8] p.13  Highlight
+      TRECHO: «Capítulo 2»
+      NOTA  : incluir referência cruzada, para que ao clicar na indicação da seção o leitor vá para a página correspondente
+
+[  9] p.13  Highlight
+      TRECHO: «Capítulo 3»
+      NOTA  : incluir referência cruzada, para que ao clicar na indicação da seção o leitor vá para a página correspondente
+
+[ 10] p.13  Highlight
+      TRECHO: «Capítulo 4»
+      NOTA  : incluir referência cruzada, para que ao clicar na indicação da seção o leitor vá para a página correspondente
+
+[ 11] p.13  Highlight
+      TRECHO: «Capítulo 5»
+      NOTA  : incluir referência cruzada, para que ao clicar na indicação da seção o leitor vá para a página correspondente
+
+[ 12] p.15  Text
+      NOTA  : falta citação de referência
+
+[ 13] p.15  Text
+      NOTA  : falta citação de referência
+
+[ 14] p.16  Text
+      NOTA  : falta citação de referência
+
+[ 15] p.16  Text
+      NOTA  : falta citação de referência
+
+[ 16] p.16  Highlight
+      TRECHO: «e um resultado só vale o quanto vale o programa que o produziu.»
+      NOTA  : falta citação de referência
+
+[ 17] p.17  Text
+      NOTA  : evite colocar a figura no meio de um parágrafo, deixe ela isolada do texto, e de preferência próxima do texto onde ela foi citada.
+
+[ 18] p.17  Text
+      NOTA  : falta citação de referência
+
+[ 19] p.17  Highlight
+      TRECHO: «Pipeline»
+      NOTA  : itálico
+
+[ 20] p.18  Highlight
+      TRECHO: «pipelines,»
+      NOTA  : itálico, e apresentar o conceito em nota de rodapé com citação de referência
+
+[ 21] p.18  Text
+      NOTA  : falta citação de referência
+
+[ 22] p.18  Text
+      NOTA  : falta citação de referência
+
+[ 23] p.18  Text
+      NOTA  : falta citação de referência
+
+[ 24] p.18  Text
+      NOTA  : falta citação de referência
+
+[ 25] p.19  Text
+      NOTA  : falta citação de referência
+
+[ 26] p.19  Text
+      NOTA  : falta citação de referência
+
+[ 27] p.20  Text
+      NOTA  : falta citação de referência
+
+[ 28] p.20  Highlight
+      TRECHO: «p-valores»
+      NOTA  : apresente conceito em nota de rodapé com citação de referência
+
+[ 29] p.20  Highlight
+      TRECHO: «—»
+      NOTA  : , tais como:
+
+[ 30] p.20  Highlight
+      TRECHO: «—»
+      NOTA  : ,
+
+[ 31] p.20  Text
+      NOTA  : falta citação de referência
+
+[ 32] p.21  Highlight
+      TRECHO: «TCC»
+      NOTA  : apresentar o significado da sigla em sua primeira ocorrência no texto
+
+[ 33] p.21  Highlight
+      TRECHO: «notebook»
+      NOTA  : apresentar conceito em nota de rodapé com citação de referência
+
+[ 34] p.21  Highlight
+      TRECHO: «CSV»
+      NOTA  : apresentar significado da sigla em sua primeira ocorrência no texto, no idioma original e traduzido
+
+[ 35] p.22  Text
+      NOTA  : evite colocar a figura no meio de um parágrafo, deixe ela isolada do texto, e de preferência próxima do texto onde ela foi citada.
+
+[ 36] p.22  Highlight
+      TRECHO: «A Tabela 1»
+      NOTA  : O Quadro 1
+
+[ 37] p.23  Highlight
+      TRECHO: «Tabela 1»
+      NOTA  : Segundo a ABNT isto é um quadro
+
+[ 38] p.23  Highlight
+      TRECHO: «A Tabela 2»
+      NOTA  : O Quadro 2
+
+[ 39] p.24  Highlight
+      TRECHO: «Tabela 2 –»
+      NOTA  : Quadro 2
+
+[ 40] p.24  Highlight
+      TRECHO: «a»
+      NOTA  : . A
+
+[ 41] p.24  Highlight
+      TRECHO: «Tabela 3 –»
+      NOTA  : Quadro 3
+
+[ 42] p.24  Highlight
+      TRECHO: «Tabela 3.»
+      NOTA  : Quadro 3
+
+[ 43] p.24  Highlight
+      NOTA  : ,
+
+[ 44] p.25  Text
+      NOTA  : quadro listagem for das margens do documento
+
+[ 45] p.25  Highlight
+      TRECHO: «bootstrap»
+      NOTA  : apresentar conceito em nota de rodapé com citação de referência
+
+[ 46] p.26  Highlight
+      TRECHO: «Tabela 4 –»
+      NOTA  : Quadro 4
+
+[ 47] p.26  Highlight
+      TRECHO: «A Tabela 4»
+      NOTA  : O Quadro
+
+[ 48] p.26  Highlight
+      TRECHO: «os arquivos os ar- quivos»
+      NOTA  : arquivos
+
+[ 49] p.26  Highlight
+      TRECHO: «SHA-256»
+      NOTA  : apresentar em nota de rodapé com citação de referência, inclusive com o significado da sigla
+
+[ 50] p.27  Highlight
+      TRECHO: «A Tabela 5»
+      NOTA  : O Quadro 5
+
+[ 51] p.28  Highlight
+      TRECHO: «Tabela 5 –»
+      NOTA  : Quadro 5
+
+[ 52] p.29  Text
+      NOTA  : quadro da listagem fora das margens do documento
+
+[ 53] p.29  Highlight
+      TRECHO: «— uma para cada equipe — e»
+      NOTA  : normalmente indica texto gerado por IA, evite
+
+[ 54] p.30  Highlight
+      TRECHO: «Tabela 6 –»
+      NOTA  : Quadro 6
+
+[ 55] p.30  Highlight
+      TRECHO: «na Tabela 6.»
+      NOTA  : no Quadro 6
+
+[ 56] p.31  Text
+      NOTA  : falta citação de referência
+
+[ 57] p.32  Highlight
+      TRECHO: «L-BFGS-B,»
+      NOTA  : apresentar significado da sigla em sua primeira ocorrência no texto, no idioma original e traduzido, pode ser em nota de rodapé, e tem que ter citação de referência
+
+[ 58] p.34  Highlight
+      TRECHO: «Validação temporal: a janela de treino só olha para trás»
+      NOTA  : retirar daqui, e deixar apenas o título da figura na legenda, senão fica repetindo de forma desnecessária
+
+[ 59] p.34  Text
+      NOTA  : colocar o reajuste em bloco como figura separada
+
+[ 60] p.34  Text
+      NOTA  : evite colocar a figura no meio de um parágrafo, deixe ela isolada do texto, e de preferência próxima do texto onde ela foi citada.
+
+[ 61] p.35  Highlight
+      TRECHO: «A Tabela 7»
+      NOTA  : O resto virando quadro, aqui seria então a Tabela 1
+
+[ 62] p.35  Highlight
+      TRECHO: «7»
+      NOTA  : 1
+
+[ 63] p.35  Highlight
+      TRECHO: «7,»
+      NOTA  : 1
+
+[ 64] p.35  Highlight
+      TRECHO: «7),»
+      NOTA  : 1
+
+[ 65] p.36  Highlight
+      TRECHO: «8»
+      NOTA  : 2
+
+[ 66] p.36  Highlight
+      TRECHO: «8»
+      NOTA  : 2
+
+[ 67] p.36  Highlight
+      TRECHO: «9»
+      NOTA  : 3
+
+[ 68] p.36  Highlight
+      TRECHO: «9»
+      NOTA  : 3
+
+[ 69] p.36  Highlight
+      TRECHO: «9.»
+      NOTA  : 3
+
+[ 70] p.37  Text
+      NOTA  : evite colocar a figura no meio de um parágrafo, deixe ela isolada do texto, e de preferência próxima do texto onde ela foi citada.
+
+[ 71] p.37  Highlight
+      TRECHO: «Vantagem do mandante por faixa de posição final»
+      NOTA  : retirar
+
+[ 72] p.37  Highlight
+      TRECHO: «7,»
+      NOTA  : 1
+
+[ 73] p.37  Highlight
+      TRECHO: «10»
+      NOTA  : 4
+
+[ 74] p.37  Highlight
+      TRECHO: «10,»
+      NOTA  : 4
+
+[ 75] p.38  Highlight
+      TRECHO: «Tabela 10 –»
+      NOTA  : Tabela 4
+
+[ 76] p.38  Highlight
+      TRECHO: «Tabela 11»
+      NOTA  : Tabela 5
+
+[ 77] p.39  Highlight
+      TRECHO: «Tabela 11»
+      NOTA  : Tabela 5
+
+[ 78] p.39  Highlight
+      TRECHO: «11,»
+      NOTA  : 5,
+
+[ 79] p.39  Highlight
+      TRECHO: «11,»
+      NOTA  : 5
+
+[ 80] p.39  Highlight
+      TRECHO: «11»
+      NOTA  : 5
+
+[ 81] p.40  Highlight
+      TRECHO: «Média de pontos por jogo: mandantes e visitantes»
+      NOTA  : retirar
+
+[ 82] p.40  Highlight
+      TRECHO: «Diferencial de pontos por jogo (mandante − visitante)»
+      NOTA  : retirar
+
+[ 83] p.40  Highlight
+      TRECHO: «12»
+      NOTA  : 6
+
+[ 84] p.40  Highlight
+      TRECHO: «— mesmos elencos, mesmo calendário e mesmo regulamento —»
+      NOTA  : uso de travessão para separar partes de frases normalmente indica uso de IA, melhor evitar
+
+[ 85] p.41  Highlight
+      TRECHO: «Tabela 12 –»
+      NOTA  : Tabela 6
+
+[ 86] p.41  Highlight
+      TRECHO: «7,»
+      NOTA  : 1,
+
+[ 87] p.41  Highlight
+      TRECHO: «12,»
+      NOTA  : 6
+
+[ 88] p.41  Highlight
+      TRECHO: «Vantagem do mandante por regime de público»
+      NOTA  : retirar
+
+[ 89] p.42  Highlight
+      TRECHO: «12»
+      NOTA  : 6
+
+[ 90] p.42  Highlight
+      TRECHO: «12,»
+      NOTA  : 6
+
+[ 91] p.42  Highlight
+      TRECHO: «13.»
+      NOTA  : 7
+
+[ 92] p.43  Highlight
+      TRECHO: «13»
+      NOTA  : 7
+
+[ 93] p.43  Highlight
+      TRECHO: «Tabela 13»
+      NOTA  : Tabela 7
+
+[ 94] p.43  Highlight
+      TRECHO: «13,»
+      NOTA  : 7
+
+[ 95] p.43  Highlight
+      TRECHO: «13,»
+      NOTA  : 7
+
+[ 96] p.44  Highlight
+      TRECHO: «14»
+      NOTA  : 8
+
+[ 97] p.44  Highlight
+      TRECHO: «Tabela 14»
+      NOTA  : Tabela 8
+
+[ 98] p.44  Highlight
+      TRECHO: «14,»
+      NOTA  : 8
+
+[ 99] p.44  Highlight
+      TRECHO: «15»
+      NOTA  : 9
+
+[100] p.45  Highlight
+      TRECHO: «Tabela 15»
+      NOTA  : Tabela 9
+
+[101] p.45  Highlight
+      TRECHO: «Desempenho preditivo — validação temporal»
+      NOTA  : retirar
+
+[102] p.45  Highlight
+      TRECHO: «Tabela 15,»
+      NOTA  : Tabela 9,
+
+[103] p.45  Highlight
+      TRECHO: «— gols são conta- gens, cada clube possui capacidades distintas de ataque e defesa, e o mando desloca a média esperada —»
+      NOTA  : travessões para separar partes de frase normalmente indicam texto gerado por IA, evite
+
+[104] p.45  Highlight
+      TRECHO: «15),»
+      NOTA  : 9
+
+[105] p.45  Highlight
+      TRECHO: «15.»
+      NOTA  : 9
+
+[106] p.46  Highlight
+      TRECHO: «Calibração — vitória do mandante»
+      NOTA  : retirar
+
+[107] p.46  Highlight
+      TRECHO: «15.»
+      NOTA  : 9
+
+[108] p.46  Highlight
+      TRECHO: «— o que eleva a acurácia —»
+      NOTA  : uso de travessão para separar partes da frase indicam texto gerado por IA, evite.
+
+[109] p.46  Highlight
+      TRECHO: «— resultado que co- necta a etapa preditiva à análise do Fator Casa conduzida nas seções anteriores.»
+      NOTA  : uso de travessão para separar partes da frase indicam texto gerado por IA, evite.
+
+[110] p.47  Highlight
+      TRECHO: «Tabela 16»
+      NOTA  : Tabela 10
+
+[111] p.47  Highlight
+      TRECHO: «16.»
+      NOTA  : 10
+
+[112] p.47  Highlight
+      TRECHO: «16,»
+      NOTA  : 10
+
+[113] p.49  Highlight
+      TRECHO: «— que recebe siste- maticamente menos cartões amarelos que o visitante — desaparece»
+      NOTA  : uso de travessão para separar partes de frase normalmente indica texto gerado por IA, evite
+
+[114] p.49  Highlight
+      TRECHO: «— resultado que ilustra concretamente a inadequação da acurácia como critério único em problemas probabilísticos.»
+      NOTA  : uso de travessão para separar partes de frase normalmente indica texto gerado por IA, evite
+
+[115] p.49  Text
+      NOTA  : dentro do contexto da Premier League, não é possível generalizar isto para outros campeonatos
+
+[116] p.49  Highlight
+      TRECHO: «pipeline»
+      NOTA  : itálico
+
+TOTAL: 116
