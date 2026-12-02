@@ -217,37 +217,53 @@ Depois da defesa, com a lista consolidada que a banca passou.
   futuros, com a fonte da liga.
 * **Cleber, juntar as equações.** Entra nos trabalhos futuros.
 
+### Feito em 02/12/2026, terceira rodada
+
+Fechadas as pendências restantes.
+
+* **D, conceitos e siglas.** Oito notas de rodapé com fonte: `pipeline`,
+  p-valor, `notebook`, `CSV`, `bootstrap`, `SHA-256`, `L-BFGS-B`, mais a
+  forma extensa de TCC na primeira ocorrência. Cinco referências novas,
+  todas conferidas: Efron (1979), Byrd et al. (1995), FIPS 180-4, RFC 4180 e
+  Rule et al. (2019).
+* **G, referência cruzada.** As chamadas já usavam `\ref`, mas o hyperref
+  marcava como link só o número, com 8pt de largura. Seis comandos novos
+  embrulham rótulo e número, e a área clicável passa a 51pt. Aplicado às 95
+  chamadas do texto.
+* **H, itálico** em `pipeline`, nas quatro ocorrências em texto corrido.
+* **I, listagens fora das margens.** A moldura é desenhada `framesep` para
+  fora do corpo e passava 6,2pt da margem. Com `xrightmargin` param em
+  537,6pt, contra 538,6pt da margem.
+* **J.** O resumo e o abstract ganham a revisão da literatura em quatro
+  frentes, e o resumo fica com 495 palavras, dentro do limite da ABNT. A
+  página 11 passa a dizer quais foram as outras alterações de 2020/21. A
+  conclusão ganha um parágrafo restringindo o alcance à Premier League.
+* **Figura do reajuste em blocos** separada, agora Figura 4, com legenda
+  própria. A função foi dividida em duas no código.
+* **Cleber nº 5**, clubes de menor torcida, acrescentado ao mecanismo de
+  apoio da torcida.
+* **Cleber nº 9**, `df` explicado em nota de rodapé como \textit{dataframe}.
+* **Cleber nº 11**, o texto agora diz que o bloco de teste é sempre uma
+  temporada completa, com 380 partidas, e nomeia as cores das barras.
+* **Cleber nº 14**, Manchester City. Ele é o 17º de 28 em diferencial, com
+  0,359 ponto, por efeito de teto: faz 2,048 pontos por jogo como visitante,
+  a melhor marca do recorte. Explicado no texto.
+* **Cleber nº 15**, o outlier é o Ipswich, com 0,368 em casa contra 0,789
+  fora, em uma única temporada de amostra. Explicado no texto.
+* **Cleber nº 16**, investimento, renovação de elenco, lesões e clima
+  entram como causas alheias ao Fator Casa na oscilação anual.
+
 ### Em aberto
 
-Do Avaliador 1:
+Dois pontos, os dois dependendo de resposta da banca:
 
-* **D, conceitos e siglas em nota de rodapé.** `pipeline`, `p-valores`,
-  `TCC`, `notebook`, `CSV`, `bootstrap`, `SHA-256` e `L-BFGS-B`. Pede o
-  significado na primeira ocorrência, no idioma original e traduzido, com
-  referência.
-* **G, referência cruzada clicável.** "Capítulo 2" a "Capítulo 5" na
-  organização do trabalho, hoje texto solto.
-* **H, itálico** em `pipeline`, nas três ocorrências.
-* **I, listagens fora das margens**, nas Listagens 2 e 3.
-* **J**, os individuais ainda não tratados: o resumo precisa cobrir também a
-  revisão da literatura, e não só os resultados; o abstract acompanha; "única
-  alteração do período" na página 11 pede que se citem as outras; a conclusão
-  generaliza além da Premier League.
-* Separar o reajuste em blocos da Figura 3 como figura própria.
+* **Avaliador 2, nº 1**, riscar "decididas" no resumo. Não aplicado de
+  propósito: sem a palavra a frase fica incorreta, porque 58,09\% é a
+  proporção entre os jogos com vencedor e sobre o total seria 44,33\%.
+* **Avaliador 2, nº 4**, "ver a citação PREMIER LEAGUE, 2024". A entrada
+  existe e a chamada compila. Pode ser o formato, pode ser que a fonte seja
+  fraca para a afirmação de superlativo que sustenta.
 
-Do Avaliador 2:
-
-* Nº 1, riscar "decididas" no resumo. **Não aplicado de propósito**, pelo
-  motivo registrado acima: sem a palavra a frase fica incorreta.
-* Nº 4, "ver a citação PREMIER LEAGUE, 2024". A entrada existe e a chamada
-  compila. Não está claro o que ele quer, e vale perguntar: pode ser o
-  formato, pode ser que a fonte seja fraca para a afirmação de superlativo
-  que sustenta.
-* Nº 5, acrescentar "clubes com menor torcida" à lista de mecanismos.
-* Nº 9, explicar `df` na Listagem 1.
-* Nº 10, margens da tabela da página 24.
-* Nº 11, "uma temporada?" no bloco de teste da Figura 3.
-* Nº 14, ausência do Manchester City na tabela de maiores diferenciais.
-* Nº 15, identificar o outlier da Figura 5.
-* Nº 16, outras causas da oscilação: investimentos, lesões, transferências,
-  eventos climáticos.
+* **Avaliador 2, nº 10**, margens da tabela da página 24. Medido no PDF
+  atual: nenhuma tabela ultrapassa a margem. O estouro era das listagens,
+  já corrigido, e provavelmente foi disso que se tratava.

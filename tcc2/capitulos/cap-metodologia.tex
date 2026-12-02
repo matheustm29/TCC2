@@ -41,7 +41,12 @@ artefatos persistidos em disco, e não por estado compartilhado em memória. A
 
 A \reflst{lst:pipeline} mostra o encadeamento no ponto de entrada da
 análise. Cada etapa recebe o resultado da anterior, e as saídas são gravadas em
-disco nos formatos que o texto consome.
+disco nos formatos que o texto consome. Na listagem, \texttt{df} nomeia o
+\textit{dataframe}\footnote{\textit{Dataframe} é a estrutura tabular em
+memória oferecida pela biblioteca pandas, com uma linha por registro e colunas
+nomeadas e tipadas.} com uma linha por partida, e \texttt{longo} nomeia o mesmo
+conjunto no formato de duas linhas por partida descrito na
+\refsec{sec:formato-longo}.
 
 \begin{sourcecode}[htb]
   \caption{Encadeamento das etapas em \texttt{scripts/executar\_analise.py}.}
@@ -684,17 +689,27 @@ modelos. A imputação de valores ausentes usa estatísticas calculadas somente
 sobre o conjunto de treino de cada janela.
 
 A \reffig{fig:walkforward} representa o protocolo. Cada linha corresponde a
-uma temporada avaliada. A janela de treino acumula todas as temporadas
-anteriores e nunca inclui informação posterior à partida prevista. O painel de
-baixo detalha o reajuste dentro da temporada de teste. São oito temporadas
-avaliadas, 3.040 partidas previstas e 38 reajustes por temporada para cada
-modelo.
+uma temporada avaliada. A barra em azul é o conjunto de treino e a barra em
+laranja, à direita dela, é o conjunto de teste, que corresponde sempre a uma
+única temporada completa, com 380 partidas. A janela de treino acumula todas as
+temporadas anteriores e nunca inclui informação posterior à partida prevista.
+A \reffig{fig:blocos} detalha o reajuste dentro dessa temporada de teste. São
+oito temporadas avaliadas, 3.040 partidas previstas e 38 reajustes por
+temporada para cada modelo.
 
 \begin{figure}[tbp]
   \centering
-  \caption{Protocolo de validação temporal e reajuste em blocos.}
+  \caption{Protocolo de validação temporal: janelas expansivas de treino.}
   \label{fig:walkforward}
   \includegraphics[width=0.88\textwidth]{./figuras/validacao_temporal.pdf}
+  \fonte{Autoria própria (2026)}
+\end{figure}
+
+\begin{figure}[tbp]
+  \centering
+  \caption{Reajuste em blocos dentro da temporada de teste.}
+  \label{fig:blocos}
+  \includegraphics[width=0.86\textwidth]{./figuras/reajuste_em_blocos.pdf}
   \fonte{Autoria própria (2026)}
 \end{figure}
 

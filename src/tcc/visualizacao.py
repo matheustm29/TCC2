@@ -471,22 +471,22 @@ def arquitetura_pipeline() -> plt.Figure:
     return fig
 
 
-def validacao_temporal(temporadas_teste=None, por_temporada: int = 380,
-                       passo: int = 10) -> plt.Figure:
-    """Janelas expansivas e o reajuste em blocos dentro da temporada de teste."""
+def validacao_temporal(temporadas_teste=None) -> plt.Figure:
+    """Janelas expansivas de treino, uma linha por temporada avaliada.
+
+    O reajuste em blocos saiu daqui para `reajuste_em_blocos`: a banca pediu
+    as duas coisas como figuras separadas, cada uma com sua legenda.
+    """
     temporadas_teste = list(temporadas_teste or
                             ("1819", "1920", "2021", "2122",
                              "2223", "2324", "2425", "2526"))
     todas = list(config.TEMPORADAS)
-    fig, (ax, az) = plt.subplots(
-        2, 1, figsize=(7.0, 5.4), gridspec_kw={"height_ratios": [3, 1],
-                                               "hspace": 0.45})
+    fig, ax = plt.subplots(figsize=(7.0, 4.0))
 
-    for eixo in (ax, az):
-        eixo.grid(False)
-        eixo.set_facecolor(SUPERFICIE)
-        for lado in ("top", "right", "left", "bottom"):
-            eixo.spines[lado].set_visible(False)
+    ax.grid(False)
+    ax.set_facecolor(SUPERFICIE)
+    for lado in ("top", "right", "left", "bottom"):
+        ax.spines[lado].set_visible(False)
 
     for linha, temporada in enumerate(temporadas_teste):
         y = len(temporadas_teste) - linha - 1
@@ -512,7 +512,17 @@ def validacao_temporal(temporadas_teste=None, por_temporada: int = 380,
                        Patch(facecolor=LARANJA, label="teste")],
               loc="upper right", bbox_to_anchor=(1.0, 1.02), ncol=1)
 
-    # painel inferior: o reajuste em blocos
+    return fig
+
+
+def reajuste_em_blocos(por_temporada: int = 380, passo: int = 10) -> plt.Figure:
+    """O reajuste dentro da temporada de teste, bloco a bloco."""
+    fig, az = plt.subplots(figsize=(7.0, 1.9))
+    az.grid(False)
+    az.set_facecolor(SUPERFICIE)
+    for lado in ("top", "right", "left", "bottom"):
+        az.spines[lado].set_visible(False)
+
     blocos = por_temporada // passo
     for i in range(blocos):
         az.barh(0, 0.84, left=i, height=0.5, color=LARANJA,
