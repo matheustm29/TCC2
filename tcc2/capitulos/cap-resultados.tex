@@ -28,6 +28,16 @@ Tabela~\ref{tab:testes} reúne os testes de hipótese aplicados.
   \fonte{Autoria própria (2026)}
 \end{table}
 
+A coluna $n$ da Tabela~\ref{tab:testes} traz dois tamanhos de amostra, e a
+diferença entre eles é deliberada. Os testes que tratam de pontos ou de simetria
+usam as 4.180 partidas do recorte. O teste binomial usa 3.190, porque a
+pergunta que ele responde é condicional: \emph{dado que a partida teve
+vencedor}, com que frequência o vencedor foi o mandante. Os 990 empates não
+entram, pois não favorecem nenhum dos lados, e incluí-los deslocaria a
+proporção para baixo sem dizer nada sobre a assimetria entre vencer em casa e
+vencer fora. Os dois recortes se reconciliam de forma direta, já que
+$4.180 - 3.190 = 990$, que são os 23,68\% de empates informados acima.
+
 Conforme a Tabela~\ref{tab:testes}, o teste binomial condicionado aos jogos
 decididos indica que o mandante vence 58,09\% deles, com intervalo de confiança de 95\% entre 56,35\% e 59,81\%. A
 razão de chances correspondente é de 1,386, isto é, as chances de vitória do
@@ -38,7 +48,10 @@ partida, com intervalo entre 0,29 e 0,45.
 A significância estatística desses resultados é inequívoca. Cabe, entretanto,
 atenção à magnitude. O $d$ de Cohen associado à diferença de pontos é de 0,143
 (Tabela~\ref{tab:testes}), valor classificado como efeito pequeno segundo as faixas convencionais
-de~\citeonline{Cohen1988}. Com uma amostra de 4.180 partidas, p-valores
+de~\citeonline{Cohen1988}. Os três primeiros testes da Tabela~\ref{tab:testes}
+produzem p-valores da ordem de $10^{-20}$, próximos entre si mas distintos, o
+que é consequência direta do tamanho da amostra e não de os testes medirem a
+mesma coisa. Com 4.180 partidas, p-valores
 reduzidos são esperados mesmo para diferenças modestas, e a interpretação
 adequada do fenômeno exige considerar as duas informações conjuntamente. O Fator
 Casa, no recorte analisado, é um efeito \textbf{consistente e sistemático, porém
@@ -84,7 +97,7 @@ essa hipótese segmentando as equipes pela posição final em cada temporada.
   \fonte{Autoria própria (2026)}
 \end{table}
 
-\begin{figure}[htb]
+\begin{figure}[tbp]
   \centering
   \caption{Vantagem do mandante por faixa de posição final.}
   \label{fig:faixa}
@@ -147,7 +160,7 @@ quase totalidade situa-se acima da linha de identidade, o que confirma que o
 fenômeno afeta praticamente todos os competidores, ainda que em intensidades
 distintas.
 
-\begin{figure}[htb]
+\begin{figure}[tbp]
   \centering
   \caption{Desempenho das equipes como mandantes e como visitantes.}
   \label{fig:dispersao}
@@ -188,7 +201,7 @@ de partida. As Figuras~\ref{fig:evolucao}
 e~\ref{fig:diferencial} apresentam, respectivamente, as séries de pontos de
 mandantes e visitantes e o diferencial entre elas.
 
-\begin{figure}[htb]
+\begin{figure}[tbp]
   \centering
   \caption{Média de pontos por jogo de mandantes e visitantes, por temporada.}
   \label{fig:evolucao}
@@ -196,7 +209,7 @@ mandantes e visitantes e o diferencial entre elas.
   \fonte{Autoria própria (2026)}
 \end{figure}
 
-\begin{figure}[htb]
+\begin{figure}[tbp]
   \centering
   \caption{Diferencial de pontos por jogo entre mandante e visitante.}
   \label{fig:diferencial}
@@ -212,7 +225,7 @@ finalizações no alvo ocorre justamente em 2020/21, a temporada de inversão do
 diferencial de pontos. A
 Figura~\ref{fig:volume} apresenta essa evolução.
 
-\begin{figure}[htb]
+\begin{figure}[tbp]
   \centering
   \caption{Evolução das finalizações no alvo e dos escanteios por mando.}
   \label{fig:volume}
@@ -247,7 +260,7 @@ conforme descrito na Seção~\ref{sec:regime-publico}.
   \fonte{Autoria própria (2026)}
 \end{table}
 
-\begin{figure}[htb]
+\begin{figure}[tbp]
   \centering
   \caption{Vantagem do mandante por regime de público.}
   \label{fig:publico}
@@ -292,6 +305,23 @@ favor da hipótese de que a familiaridade com o ambiente e o desgaste logístico
 imposto ao visitante respondem por parcela mais relevante do fenômeno do que a
 pressão da torcida sobre a arbitragem.
 
+Uma alternativa precisa ser considerada antes de atribuir o desaparecimento do
+viés disciplinar à ausência de público. O \textit{Video Assistant Referee}
+(VAR), árbitro assistente de vídeo, estreou na \textit{Premier League}
+justamente na temporada 2019/20, depois de aprovado pelos clubes em novembro de
+2018 e testado ao longo de
+2018/19~\cite{PremierLeagueVAR2019}. Uma tecnologia que revisa decisões do
+árbitro é candidata natural a reduzir qualquer viés sistemático em favor do
+mandante, e a coincidência de datas é incômoda.
+
+O desenho adotado aqui, contudo, já neutraliza essa alternativa. A comparação é
+feita \emph{dentro} de 2019/20, e o VAR vigorava igualmente nas partidas com
+público e nas partidas sem público daquela temporada. O que distingue os dois
+grupos é a presença de torcida, não o regime de arbitragem. O VAR, por outro
+lado, confunde-se de fato com a comparação entre temporadas, e esse é mais um
+motivo para não apoiar a conclusão no contraste entre 2019/20 e os anos
+anteriores. A Seção~\ref{sec:trabalhos-futuros} retoma o ponto.
+
 \section{Modelagem do Mando de Campo}\label{sec:res-modelo}
 
 As seções anteriores apoiaram-se em médias condicionais, que não controlam pela
@@ -326,7 +356,7 @@ temporada, com os respectivos intervalos de confiança.
   \fonte{Autoria própria (2026)}
 \end{table}
 
-\begin{figure}[htb]
+\begin{figure}[tbp]
   \centering
   \caption{Parâmetro de mando ajustado por força do adversário, com IC de 95\%.}
   \label{fig:gamma}
@@ -404,7 +434,7 @@ validação temporal, agregado sobre as oito temporadas de teste, totalizando
   \fonte{Autoria própria (2026)}
 \end{table}
 
-\begin{figure}[htb]
+\begin{figure}[tbp]
   \centering
   \caption{Desempenho preditivo dos modelos avaliados.}
   \label{fig:preditivo}
@@ -442,7 +472,7 @@ previsibilidade característico da modalidade.
 A Figura~\ref{fig:calibracao} compara, em faixas de probabilidade prevista, a
 frequência efetivamente observada de vitórias do mandante.
 
-\begin{figure}[htb]
+\begin{figure}[tbp]
   \centering
   \caption{Curvas de calibração para a previsão de vitória do mandante.}
   \label{fig:calibracao}

@@ -70,6 +70,33 @@ apresentou \textit{log-loss} pior que o da frequência base, em razão de
 calibração deficiente. Esse caso ilustra concretamente a inadequação da
 acurácia como critério único em problemas probabilísticos.
 
+\section{Sobre a Precisão das Estimativas}\label{sec:precisao}
+
+Os valores retomados acima são estimativas, e cada um deles carrega uma margem
+de erro que o Capítulo~\ref{cap:resultados} apresenta junto do próprio número.
+Convém reuni-las aqui, porque a leitura de um resultado isolado tende a
+ignorá-las.
+
+A vantagem de 0,37 ponto por partida tem intervalo de 95\% entre 0,29 e 0,45.
+A proporção de 58,09\% de vitórias do mandante entre os jogos decididos tem
+intervalo entre 56,35\% e 59,81\%. O acréscimo de 21,7\% em gols esperados vem
+de $\gamma = 0{,}1967$, com intervalo entre 0,1605 e 0,2329. Esses três são
+estreitos o bastante para que a conclusão não dependa de onde se caia dentro
+deles.
+
+O mesmo não vale para as estimativas por recorte. O contraste entre
+\textit{Big Six} e demais clubes apoia-se em 28 observações e produz intervalo
+de $-0{,}069$ a $0{,}172$, que contém o zero. O contraste com e sem público
+dentro de 2019/20 produz intervalo de $-0{,}637$ a $0{,}599$, largo o
+suficiente para acomodar efeitos de sinais opostos. Nos dois casos a leitura
+correta é que os dados \textbf{não distinguem} as hipóteses, e não que as
+tenham igualado. O mesmo cuidado se aplica ao parâmetro de mando por temporada,
+cujos intervalos se sobrepõem entre quase todas as temporadas.
+
+A distinção importa porque as duas situações costumam ser relatadas da mesma
+forma. Ausência de diferença detectável não é demonstração de ausência de
+diferença.
+
 \section{Contribuições}\label{sec:contribuicoes}
 
 As principais contribuições deste trabalho são:
@@ -128,6 +155,12 @@ O trabalho apresenta as seguintes limitações:
   \item \textbf{Descontinuidade na série histórica.} Comparações de finalizações
     no alvo que atravessem a temporada 2013/14 não são válidas, o que restringe
     o estudo de caso sobre mudanças de estádio a métricas de pontos e gols;
+  \item \textbf{Coincidência entre o VAR e a pandemia.} O árbitro assistente
+    de vídeo estreou na \textit{Premier League} em 2019/20, a mesma temporada
+    das primeiras partidas sem público~\cite{PremierLeagueVAR2019}. O contraste
+    construído dentro de 2019/20 não é afetado, porque o VAR vigorava nos dois
+    grupos comparados, mas qualquer comparação entre temporadas que atravesse
+    2019/20 confunde os dois efeitos;
   \item \textbf{Escopo a uma única liga.} Os resultados referem-se à
     \textit{Premier League} e não são automaticamente generalizáveis a
     competições com outras características de calendário, deslocamento e cultura
@@ -153,5 +186,16 @@ A partir das limitações identificadas, sugerem-se as seguintes direções:
     vantagem em resultados se reproduzem em contextos distintos;
   \item \textbf{Investigação da temporada 2024/25}, cujo parâmetro de mando
     próximo de zero não encontra explicação evidente e não foi objeto de análise
-    específica neste trabalho.
+    específica neste trabalho;
+  \item \textbf{Unificação das formulações em um único modelo.} O modelo de
+    Poisson bivariado e os modelos preditivos de comparação foram escritos como
+    especificações separadas, cada uma com seu conjunto de variáveis. Reuni-las
+    em uma formulação só, na qual as forças de ataque e defesa e o termo de
+    mando convivam com as variáveis de contexto em um mesmo preditor linear,
+    permitiria medir o ganho de cada componente dentro da mesma estrutura, em
+    vez de comparar modelos de famílias distintas;
+  \item \textbf{Isolamento do efeito do VAR}, cuja introdução em 2019/20
+    coincide com o início das partidas sem público. Separar as duas influências
+    exige recorte que contemple ligas nas quais a adoção do recurso ocorreu em
+    temporada distinta da pandemia.
 \end{enumerate}

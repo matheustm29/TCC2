@@ -229,3 +229,20 @@
   \end{Spacing}%
   \cleardoublepage%
 }
+
+%% ####################################################
+%% Posicionamento das figuras
+%%
+%% A banca pediu que a figura não parta um parágrafo ao meio. Quem permitia
+%% isso era o "h" de \begin{figure}[htb], trocado por [tbp] em todas elas.
+%% Só isso, porém, faz a figura migrar para longe do ponto em que foi citada,
+%% porque os limites padrão do LaTeX reservam boa parte da página ao texto.
+%% Os valores abaixo abrem espaço para que o flutuante fique no topo da
+%% própria página da citação, ou da seguinte.
+\renewcommand{\topfraction}{0.85}      % fração da página que um flutuante pode ocupar no topo
+\renewcommand{\bottomfraction}{0.70}   % idem, no rodapé
+\renewcommand{\textfraction}{0.10}     % texto mínimo exigido numa página com flutuante
+\renewcommand{\floatpagefraction}{0.75}% ocupação mínima para uma página só de flutuantes
+\setcounter{topnumber}{3}
+\setcounter{bottomnumber}{2}
+\setcounter{totalnumber}{4}

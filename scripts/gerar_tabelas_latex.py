@@ -38,12 +38,18 @@ def _num(valor, casas=3, sinal=False):
 
 
 def _p(valor):
-    """p-valores muito pequenos viram notação científica legível."""
+    """p-valores muito pequenos viram notação científica legível.
+
+    A versão anterior arredondava para a potência de dez seguinte, e três
+    testes diferentes saíam com o mesmo "$<10^{-19}$". A banca perguntou se
+    os valores eram mesmo iguais. Não eram, então agora sai a mantissa.
+    """
     if pd.isna(valor):
         return "---"
     if valor < 0.001:
-        expoente = f"{valor:.0e}".split("e")[1]
-        return f"$<10^{{{int(expoente) + 1}}}$"
+        mantissa, expoente = f"{valor:.1e}".split("e")
+        return (f"${mantissa.replace('.', '{,}')} "
+                f"\\times 10^{{{int(expoente)}}}$")
     return _num(valor, 3)
 
 
