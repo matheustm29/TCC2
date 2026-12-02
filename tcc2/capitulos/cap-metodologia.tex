@@ -6,14 +6,17 @@ Este capítulo detalha os procedimentos metodológicos adotados para a realizaç
 do estudo, cobrindo as fases de coleta, tratamento e preparação dos dados, bem
 como as decisões de projeto que sustentam a reprodutibilidade da análise. A
 estrutura da pesquisa fundamenta-se no modelo CRISP-DM, descrito na
-Seção~\ref{sec:crisp-dm}.
+\refsec{sec:crisp-dm}.
 
 \section{Arquitetura da Solução Computacional}\label{sec:arquitetura}
 
 A etapa anterior desta pesquisa foi conduzida integralmente em um
-\textit{notebook} único, no qual coleta, tratamento, cálculo e redação ocupavam o
+\textit{notebook}\footnote{\textit{Notebook} é o documento interativo que
+intercala células de código, suas saídas e texto em um mesmo arquivo, executadas
+na ordem que o autor escolher~\cite{Rule2019}.} único, no qual coleta,
+tratamento, cálculo e redação ocupavam o
 mesmo arquivo. Essa organização tornou possível um erro de agregação que só foi
-detectado na apresentação do TCC~1, porque uma célula de \textit{notebook} não
+detectado na apresentação do Trabalho de Conclusão de Curso (TCC)~1, porque uma célula de \textit{notebook} não
 admite verificação automatizada. A reformulação descrita nesta seção parte desse
 diagnóstico. O processamento foi reorganizado como um programa, com fronteiras
 explícitas entre as etapas, e cada procedimento de cálculo passou a ser coberto
@@ -25,7 +28,7 @@ A solução foi implementada como um pacote Python, \texttt{src/tcc/}, composto 
 sete módulos dispostos em camadas, sem dependências circulares. Cada camada
 consome exclusivamente a anterior e comunica-se com a seguinte por meio de
 artefatos persistidos em disco, e não por estado compartilhado em memória. A
-Figura~\ref{fig:arquitetura} apresenta essa organização.
+\reffig{fig:arquitetura} apresenta essa organização.
 
 \begin{figure}[tbp]
   \centering
@@ -36,7 +39,7 @@ Figura~\ref{fig:arquitetura} apresenta essa organização.
   \fonte{Autoria própria (2026)}
 \end{figure}
 
-A Listagem~\ref{lst:pipeline} mostra o encadeamento no ponto de entrada da
+A \reflst{lst:pipeline} mostra o encadeamento no ponto de entrada da
 análise. Cada etapa recebe o resultado da anterior, e as saídas são gravadas em
 disco nos formatos que o texto consome.
 
@@ -75,7 +78,7 @@ O módulo \texttt{config.py} concentra as constantes do estudo, como o recorte
 temporal, as janelas de datas dos regimes de público, os limiares de
 significância e a semente dos geradores pseudoaleatórios. Dessa forma, nenhuma
 decisão de escopo fica embutida no corpo de uma rotina de cálculo. O diretório \texttt{tests/}
-atravessa todas as camadas, conforme discutido na Seção~\ref{sec:verificacao}.
+atravessa todas as camadas, conforme discutido na \refsec{sec:verificacao}.
 
 A execução ocorre por dois pontos de entrada, separados por custo computacional.
 O primeiro, \texttt{executar\_analise.py}, percorre coleta, preparação, testes de
@@ -83,7 +86,10 @@ hipótese e geração de figuras. O segundo, \texttt{executar\_mo\-de\-la\-gem.p
 executa a estimação do modelo de Poisson bivariado e a validação temporal dos
 modelos preditivos, etapa consideravelmente mais lenta porque reestima o modelo
 centenas de vezes. Um terceiro script, \texttt{gerar\_tabelas\_latex.py},
-converte os arquivos CSV de resultado em tabelas formatadas.
+converte os arquivos CSV\footnote{\textit{Comma-Separated Values}, ou valores
+separados por vírgula: formato de texto em que cada linha é um registro e as
+colunas são delimitadas por um caractere separador~\cite{RFC4180}.} de
+resultado em tabelas formatadas.
 
 Essa separação sustenta a regra que organiza todo o trabalho, segundo a qual
 \textbf{nenhum valor numérico é transcrito manualmente para o texto}. Toda tabela e toda figura
@@ -95,7 +101,7 @@ dados propaga-se ao texto por reexecução e recompilação, sem intervenção m
 
 O desenvolvimento ocorreu em Python~3, com as versões das bibliotecas fixadas em
 arquivo de dependências para assegurar que execuções futuras reproduzam os
-mesmos resultados. O Quadro~\ref{quad:bibliotecas} relaciona as bibliotecas
+mesmos resultados. O \refquad{quad:bibliotecas} relaciona as bibliotecas
 empregadas e sua função no trabalho.
 
 \begin{tabframed}[htb]
@@ -124,14 +130,14 @@ empregadas e sua função no trabalho.
 
 Cabe registrar o que \emph{não} foi delegado a biblioteca. O modelo de Poisson
 bivariado e o sistema de \textit{rating} Elo foram implementados integralmente
-neste trabalho, conforme descrito nas Seções~\ref{sec:met-dixon-coles}
-e~\ref{sec:met-preditivo}. Da biblioteca de aprendizado de máquina utilizam-se
+neste trabalho, conforme descrito na \refsec{sec:met-dixon-coles} e na
+\refsec{sec:met-preditivo}. Da biblioteca de aprendizado de máquina utilizam-se
 apenas os dois modelos de comparação.
 
 \subsection{Correspondência com as Fases do CRISP-DM}\label{sec:crisp-mapa}
 
-A Seção~\ref{sec:crisp-dm} apresentou o CRISP-DM em termos gerais. O
-Quadro~\ref{quad:crisp} explicita a correspondência entre cada fase do modelo de
+A \refsec{sec:crisp-dm} apresentou o CRISP-DM em termos gerais. O
+\refquad{quad:crisp} explicita a correspondência entre cada fase do modelo de
 processo e os componentes que a implementam neste trabalho, de modo que a adoção
 da metodologia possa ser verificada no código, e não apenas declarada.
 
@@ -145,7 +151,7 @@ da metodologia possa ser verificada no código, e não apenas declarada.
     \hline
     \textbf{Fase} & \textbf{Componente} & \textbf{Procedimentos} \\
     \hline
-    Entendimento do negócio & Capítulo~\ref{cap:introducao} &
+    Entendimento do negócio & \refcap{cap:introducao} &
       Formulação da pergunta de pesquisa e dos objetivos \\
     Entendimento dos dados & \texttt{coleta.py} &
       Procedência, verificação de integridade e detecção de quebra de série
@@ -160,7 +166,7 @@ da metodologia possa ser verificada no código, e não apenas declarada.
       Intervalos de confiança, tamanho de efeito, \textit{log-loss},
       escore de Brier e curvas de calibração \\
     Implantação & \texttt{scripts/}, \texttt{tabelas/}, \texttt{figuras/} &
-      Pipeline reexecutável e publicação do código-fonte \\
+      \textit{Pipeline} reexecutável e publicação do código-fonte \\
     \hline
   \end{tabular}
   \fonte{Autoria própria (2026)}
@@ -170,12 +176,12 @@ O caráter iterativo do modelo manifestou-se de forma concreta. A fase de
 modelagem revelou que o procedimento de cálculo do erro padrão subestimava a
 incerteza, o que exigiu retorno à implementação antes que qualquer resultado
 pudesse ser reportado. Esse episódio é descrito na
-Seção~\ref{sec:met-dixon-coles}.
+\refsec{sec:met-dixon-coles}.
 
 \subsection{Verificação Automatizada e Reprodutibilidade}\label{sec:verificacao}
 
 O código é acompanhado de uma suíte de 81 testes automatizados, distribuídos por
-módulo conforme o Quadro~\ref{quad:testes-automatizados}. Os testes não se limitam a verificar
+módulo conforme o \refquad{quad:testes-automatizados}. Os testes não se limitam a verificar
 que as funções executam sem erro. Parte deles constrói cenários sintéticos com
 resposta conhecida e exige que o procedimento a recupere.
 
@@ -209,11 +215,11 @@ Dois testes merecem destaque por fixarem propriedades que erros silenciosos
 violariam. O primeiro, no módulo preditivo, altera o placar de uma partida e
 exige que nenhuma variável explicativa daquela mesma partida se modifique. É a
 formulação executável da ausência de vazamento temporal, discutida na
-Seção~\ref{sec:vazamento}. O segundo, no módulo de modelos, gera partidas
+\refsec{sec:vazamento}. O segundo, no módulo de modelos, gera partidas
 sintéticas a partir de parâmetros conhecidos e verifica se a estimação os
 recupera dentro do intervalo declarado.
 
-A Listagem~\ref{lst:vazamento} apresenta o primeiro deles na forma em que está
+A \reflst{lst:vazamento} apresenta o primeiro deles na forma em que está
 implementado. O teste reconstrói todas as variáveis explicativas a partir de uma
 base em que apenas o placar de uma partida foi alterado e compara, variável por
 variável, os valores daquela mesma partida. Qualquer diferença indica que alguma
@@ -246,16 +252,19 @@ def test_features_nao_usam_o_resultado_da_propria_partida():
   \fonte{Autoria própria (2026)}
 \end{sourcecode}
 
-O teste da Listagem~\ref{lst:vazamento} passaria por acidente caso todas as
+O teste da \reflst{lst:vazamento} passaria por acidente caso todas as
 variáveis fossem constantes. Por isso existe o segundo teste citado acima, que
 exige o oposto nas partidas posteriores. Alterado o placar da partida $n$, o
 \textit{rating} Elo das partidas seguintes tem de mudar.
 
 A reprodutibilidade apoia-se em três mecanismos. O primeiro é o armazenamento
 local dos arquivos originais com resumo criptográfico, descrito na
-Seção~\ref{sec:integridade}. O segundo é a fixação das versões de todas as
+\refsec{sec:integridade}. O segundo é a fixação das versões de todas as
 bibliotecas. O terceiro é a definição de uma semente única para os geradores
-pseudoaleatórios, empregada tanto na reamostragem \textit{bootstrap} quanto nos
+pseudoaleatórios, empregada tanto na reamostragem
+\textit{bootstrap}\footnote{O \textit{bootstrap} estima a incerteza de uma
+estatística por reamostragem com reposição da própria amostra, sem supor forma
+para a distribuição dos dados~\cite{Efron1979}.} quanto nos
 modelos de aprendizado de máquina.
 
 \section{Coleta e Fonte de Dados}\label{sec:coleta}
@@ -277,9 +286,9 @@ Cada temporada corresponde a um arquivo CSV independente, com uma linha por
 partida e 380 linhas por temporada, perfazendo cerca de 30~KB por arquivo. O
 volume total do recorte é, portanto, modesto. O esforço computacional do
 trabalho não reside no tamanho do conjunto, mas no seu tratamento, conforme
-exposto na Seção~\ref{sec:defeitos}.
+exposto na \refsec{sec:defeitos}.
 
-O Quadro~\ref{quad:colunas} agrupa as 22 colunas aproveitadas. A fonte
+O \refquad{quad:colunas} agrupa as 22 colunas aproveitadas. A fonte
 disponibiliza ainda dezenas de colunas com cotações de casas de apostas, não
 utilizadas neste recorte.
 
@@ -306,7 +315,7 @@ utilizadas neste recorte.
 
 Além das 11 temporadas do recorte principal, foram coletadas as seis temporadas
 anteriores, de 2009/10 a 2014/15, empregadas exclusivamente na verificação de
-comparabilidade histórica descrita na Seção~\ref{sec:quebras}.
+comparabilidade histórica descrita na \refsec{sec:quebras}.
 
 \subsection{Integridade e Procedência dos Dados}\label{sec:integridade}
 
@@ -317,7 +326,11 @@ possam produzir números diferentes sem qualquer indicação disso.
 
 Para evitar esse comportamento, adotou-se o seguinte procedimento. Os arquivos
 são baixados uma única vez e armazenados localmente. A procedência
-de cada arquivo, a data de acesso e seu resumo criptográfico SHA-256 ficam
+de cada arquivo, a data de acesso e seu resumo criptográfico
+SHA-256\footnote{\textit{Secure Hash Algorithm} de 256 bits, ou algoritmo de
+resumo criptográfico de 256 bits: produz, para um arquivo qualquer, uma
+sequência de tamanho fixo que muda por completo se um único byte do arquivo for
+alterado~\cite{FIPS1804}.} ficam
 registrados em um manifesto. Toda execução seguinte confere os arquivos contra
 esse manifesto e interrompe o processamento em caso de divergência. Falhas de
 coleta, por sua vez, interrompem a execução em vez de serem registradas e
@@ -339,7 +352,7 @@ provedor dos dados. Em consequência, comparações dessa variável que atravess
 fronteira de 2013/14 não são válidas. O recorte principal do trabalho situa-se
 integralmente após essa descontinuidade e, portanto, não é afetado. A restrição
 aplica-se apenas ao estudo de caso apresentado na
-Seção~\ref{sec:resultados-estadios}.
+\refsec{sec:resultados-estadios}.
 
 \section{Preparação e Engenharia de Dados}\label{sec:preparacao}
 
@@ -351,7 +364,7 @@ possível responder aos objetivos específicos da pesquisa.
 A inspeção dos arquivos revelou quatro defeitos capazes de corromper a análise
 sem produzir mensagem de erro. Cada procedimento de tratamento descrito adiante
 responde a um defeito observado, e não à aplicação genérica de boas práticas. O
-Quadro~\ref{quad:defeitos} os sintetiza.
+\refquad{quad:defeitos} os sintetiza.
 
 \begin{tabframed}[htb]
   \centering
@@ -377,19 +390,19 @@ Quadro~\ref{quad:defeitos} os sintetiza.
     Reescrita periódica dos arquivos na fonte &
       Execuções em datas distintas produzem resultados distintos sem aviso &
       Armazenamento local com manifesto de resumos SHA-256
-      (Seção~\ref{sec:integridade}) \\
+      (\refsec{sec:integridade}) \\
     \addlinespace
     Descontinuidade no critério de registro de finalizações no alvo &
       Comparação histórica de uma variável cuja definição mudou &
       Rotina de detecção de quebra de série e restrição explícita do intervalo
-      comparável (Seção~\ref{sec:quebras}) \\
+      comparável (\refsec{sec:quebras}) \\
     \hline
   \end{tabular}
   \fonte{Autoria própria (2026)}
 \end{tabframed}
 
-A Listagem~\ref{lst:datas} apresenta o trecho que resolve o primeiro defeito do
-Quadro~\ref{quad:defeitos}. Cada formato é aplicado apenas às linhas que casam
+A \reflst{lst:datas} apresenta o trecho que resolve o primeiro defeito do
+\refquad{quad:defeitos}. Cada formato é aplicado apenas às linhas que casam
 com ele, e a conversão final ocorre uma única vez, de modo que o tipo da coluna
 não dependa de qual formato apareceu primeiro.
 
@@ -492,9 +505,9 @@ comparações.
 
 Concluída a preparação, o processamento persiste dois conjuntos. O primeiro
 reúne as 4.180 partidas em 29 colunas, sendo as 22 originais e as sete derivadas
-relacionadas no Quadro~\ref{quad:derivadas}. O segundo contém as tabelas de
+relacionadas no \refquad{quad:derivadas}. O segundo contém as tabelas de
 classificação, com 220 registros, correspondentes a 11 temporadas de 20 clubes.
-O formato longo descrito na Seção~\ref{sec:formato-longo}, utilizado nas
+O formato longo descrito na \refsec{sec:formato-longo}, utilizado nas
 agregações por clube, possui 8.360 observações.
 
 \begin{tabframed}[htb]
@@ -514,17 +527,17 @@ agregações por clube, possui 8.360 observações.
       Soma dos gols das duas equipes \\
     \texttt{publico} &
       Regime de público da partida, atribuído por data
-      (Seção~\ref{sec:regime-publico}) \\
+      (\refsec{sec:regime-publico}) \\
     \texttt{mandante\_big\_six}, \texttt{visitante\_big\_six} &
       Pertencimento ao grupo de referência, usado no contraste do
-      Capítulo~\ref{cap:resultados} \\
+      \refcap{cap:resultados} \\
     \hline
   \end{tabular}
   \fonte{Autoria própria (2026)}
 \end{tabframed}
 
 A distribuição das partidas entre os regimes de público é desigual, o que
-condiciona a análise do Capítulo~\ref{cap:resultados}. Ocorreram com público
+condiciona a análise do \refcap{cap:resultados}. Ocorreram com público
 pleno 3.708 partidas, contra 419 sem público e 53 sob liberação parcial. O recorte
 contempla 34 clubes distintos, número superior aos 20 participantes de cada
 temporada em razão do acesso e do rebaixamento ao longo do período.
@@ -548,7 +561,7 @@ independentes não se sustenta.
 
 Todos os resultados inferenciais são reportados com estimativa pontual, intervalo
 de confiança de 95\% e tamanho de efeito, conforme discutido na
-Seção~\ref{sec:efeito}. Algumas estatísticas deste trabalho, como a diferença entre faixas de
+\refsec{sec:efeito}. Algumas estatísticas deste trabalho, como a diferença entre faixas de
 classificação, não possuem fórmula fechada para o cálculo do intervalo de
 confiança. Nesses casos recorreu-se à reamostragem \textit{bootstrap}. Sorteia-se
 repetidamente, com reposição, uma amostra do mesmo tamanho da original,
@@ -571,7 +584,7 @@ dessas frentes.
 \subsection{Modelo de Poisson Bivariado}\label{sec:met-dixon-coles}
 
 Adotou-se o modelo de \citeonline{DixonColes1997}, apresentado na
-Equação~\ref{eq:dixon-coles} e estimado por máxima verossimilhança. As forças de
+\refeq{eq:dixon-coles} e estimado por máxima verossimilhança. As forças de
 ataque e defesa só ficam determinadas depois que se fixa um ponto de referência,
 porque somar uma constante a todos os ataques e subtraí-la de todas as defesas
 produz exatamente as mesmas previsões. Esse ponto de referência foi fixado
@@ -611,7 +624,11 @@ do código. O último termo de ataque é reconstruído como o simétrico da soma
 demais no momento em que o vetor é lido. Assim, qualquer ponto que o otimizador
 visite já a satisfaz.
 
-A minimização da log-verossimilhança negativa usa o algoritmo L-BFGS-B,
+A minimização da log-verossimilhança negativa usa o algoritmo
+L-BFGS-B\footnote{\textit{Limited-memory Broyden--Fletcher--Goldfarb--Shanno
+with Bounds}, ou método de memória limitada com restrições de caixa: variante
+quase-Newton que guarda apenas as últimas atualizações da curvatura e admite
+limites inferior e superior para cada parâmetro~\cite{Byrd1995}.},
 disponível no \textit{SciPy}, com limites sobre $\rho$. Num problema desse
 tamanho, o otimizador pode esgotar o número de avaliações permitidas antes de
 convergir. A rotina trata esse caso reiniciando a otimização a partir do último
@@ -635,7 +652,7 @@ cobrem o valor verdadeiro na proporção esperada.
 \subsection{Modelos Preditivos}\label{sec:met-preditivo}
 
 A etapa preditiva teve como alvo o resultado da partida, em suas três
-categorias. Conforme exposto na Seção~\ref{sec:vazamento}, nenhuma estatística
+categorias. Conforme exposto na \refsec{sec:vazamento}, nenhuma estatística
 produzida durante a partida foi usada como variável explicativa. As variáveis
 empregadas usam apenas informação disponível antes do apito inicial:
 
@@ -666,7 +683,7 @@ temporada, a comparação mediria o protocolo de reajuste em vez da qualidade do
 modelos. A imputação de valores ausentes usa estatísticas calculadas somente
 sobre o conjunto de treino de cada janela.
 
-A Figura~\ref{fig:walkforward} representa o protocolo. Cada linha corresponde a
+A \reffig{fig:walkforward} representa o protocolo. Cada linha corresponde a
 uma temporada avaliada. A janela de treino acumula todas as temporadas
 anteriores e nunca inclui informação posterior à partida prevista. O painel de
 baixo detalha o reajuste dentro da temporada de teste. São oito temporadas

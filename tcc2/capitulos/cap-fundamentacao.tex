@@ -109,7 +109,7 @@ referência~\cite{Chapman2000} organiza o trabalho em seis fases:
     relatórios finais, códigos reaproveitáveis ou \textit{dashboards}.
 \end{enumerate}
 
-A Figura~\ref{fig:crispdm} representa o modelo. As setas de duplo sentido entre
+A \reffig{fig:crispdm} representa o modelo. As setas de duplo sentido entre
 pares de fases vizinhas indicam que o retorno a uma fase anterior faz parte do
 processo e não constitui desvio dele. O anel externo envolve todas as seis
 fases, e não apenas o retorno ao entendimento do negócio. É o processo inteiro
@@ -130,7 +130,7 @@ constituem uma sequência linear, e descobertas feitas em etapas avançadas
 frequentemente exigem o retorno a etapas anteriores. Esse aspecto é
 particularmente relevante neste trabalho, no qual a fase de modelagem revelou
 limitações na preparação dos dados que exigiram revisão retroativa, conforme
-descrito no Capítulo~\ref{cap:metodologia}.
+descrito no \refcap{cap:metodologia}.
 
 \section{Engenharia de Software para Pesquisa Reprodutível}\label{sec:eng-software}
 
@@ -140,7 +140,7 @@ implementação. Em um trabalho quantitativo, o código é o instrumento de medi
 de modo que a confiabilidade do resultado não excede a do programa que o
 produziu~\cite{Sandve2013,Wilson2014}. Esta seção reúne as
 práticas de engenharia de software que fundamentam as decisões técnicas descritas
-no Capítulo~\ref{cap:metodologia}.
+no \refcap{cap:metodologia}.
 
 \subsection{Reprodutibilidade como Requisito}\label{sec:reprodutibilidade}
 
@@ -167,7 +167,7 @@ o pesquisador que adota essas práticas escreve software melhor, e não apenas m
 organizado, porque erros passam a ser encontrados em vez de permanecerem
 invisíveis.
 
-\subsection{Pipeline de Dados e Dívida Técnica}\label{sec:divida-tecnica}
+\subsection{\textit{Pipeline} de Dados e Dívida Técnica}\label{sec:divida-tecnica}
 
 Sistemas que aprendem a partir de dados raramente são, em volume de código,
 sistemas de aprendizado. \citeonline{Sculley2015} mostram que o modelo
@@ -177,7 +177,9 @@ configuração e monitoramento. Os autores denominam dívida técnica oculta ao
 custo que essa camada acumula quando é tratada como código acessório.
 
 Entre os padrões problemáticos que descrevem está o que chamam de emaranhado de
-pipelines~\cite{Sculley2015}, situação em que as etapas de preparação crescem por acréscimo, sem
+\textit{pipelines}\footnote{\textit{Pipeline}, neste trabalho, designa a
+sequência de etapas de processamento em que a saída de cada uma é a entrada da
+seguinte, da coleta do dado bruto ao resultado publicado~\cite{Sculley2015}.}, situação em que as etapas de preparação crescem por acréscimo, sem
 fronteiras definidas, até que nenhuma delas possa ser alterada ou testada
 isoladamente. O trabalho conduzido em um único arquivo interativo, no qual
 coleta, transformação e análise se misturam, é a forma que esse emaranhado
@@ -186,7 +188,7 @@ assume em contexto acadêmico.
 A resposta recomendada é separar as etapas por fronteiras explícitas, de modo que
 cada uma possa ser verificada por conta própria e que a saída de uma seja a
 entrada bem definida da seguinte~\cite{Sculley2015}. É essa a organização adotada na
-Seção~\ref{sec:camadas}.
+\refsec{sec:camadas}.
 
 \subsection{Verificação de Software Científico}\label{sec:teste-cientifico}
 
@@ -202,14 +204,14 @@ Os autores catalogam duas respostas recorrentes na literatura, ambas empregadas
 neste trabalho. A primeira é o uso de dados sintéticos com resposta conhecida.
 Em vez de testar o estimador contra dados reais, geram-se observações a partir
 do próprio modelo, com parâmetros escolhidos, e verifica-se se o procedimento os
-recupera. A Seção~\ref{sec:met-dixon-coles} descreve a aplicação dessa técnica
+recupera. A \refsec{sec:met-dixon-coles} descreve a aplicação dessa técnica
 ao parâmetro de mando, e foi ela que revelou uma falha no cálculo original do
 erro padrão.
 
 A segunda é o teste de propriedades, ou relações metamórficas, em que não se
 verifica o valor da saída, mas uma relação que ela deve obedecer quando a
 entrada é modificada de forma controlada~\cite{Kanewala2014}. A trava contra vazamento descrita na
-Seção~\ref{sec:met-preditivo} pertence a essa categoria. Ela não afirma qual
+\refsec{sec:met-preditivo} pertence a essa categoria. Ela não afirma qual
 deveria ser o valor de cada variável explicativa. Afirma apenas que alterar o
 placar de uma partida não pode alterar as variáveis daquela mesma partida, o que
 é uma propriedade verificável sem conhecer a resposta certa.
@@ -287,7 +289,11 @@ aproximadamente 70\% das vezes.
 
 \subsection{Significância Estatística e Tamanho de Efeito}\label{sec:efeito}
 
-Em conjuntos de dados grandes, p-valores reduzidos são facilmente obtidos mesmo
+Em conjuntos de dados grandes, p-valores\footnote{O p-valor é a
+probabilidade de se observar um resultado ao menos tão extremo quanto o obtido,
+supondo verdadeira a hipótese nula. Não é a probabilidade de a hipótese nula ser
+verdadeira, nem mede a magnitude do efeito~\cite{Wasserstein2016}.} reduzidos
+são facilmente obtidos mesmo
 para diferenças de magnitude irrelevante, uma vez que a estatística de teste
 cresce com o tamanho da amostra. Por essa razão, recomenda-se que resultados
 inferenciais sejam reportados acompanhados de estimativas pontuais, intervalos de

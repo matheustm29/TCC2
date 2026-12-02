@@ -4,21 +4,21 @@
 
 Este capítulo apresenta e discute os resultados obtidos sobre o conjunto de
 4.180 partidas da \textit{Premier League} disputadas entre as temporadas
-2015/16 e 2025/26. A Seção~\ref{sec:res-magnitude} quantifica a magnitude da
-vantagem do mandante. A Seção~\ref{sec:res-faixa} examina a heterogeneidade
-dessa vantagem entre equipes de diferentes faixas de classificação. As
-Seções~\ref{sec:res-temporal} e~\ref{sec:res-publico} tratam, respectivamente,
-da evolução temporal do fenômeno e do papel do público. As
-Seções~\ref{sec:res-modelo} e~\ref{sec:res-preditivo} apresentam os resultados
+2015/16 e 2025/26. A \refsec{sec:res-magnitude} quantifica a magnitude da
+vantagem do mandante. A \refsec{sec:res-faixa} examina a heterogeneidade
+dessa vantagem entre equipes de diferentes faixas de classificação. A
+\refsec{sec:res-temporal} e a \refsec{sec:res-publico} tratam, respectivamente,
+da evolução temporal do fenômeno e do papel do público. A
+\refsec{sec:res-modelo} e a \refsec{sec:res-preditivo} apresentam os resultados
 da modelagem estatística e da modelagem preditiva, e a
-Seção~\ref{sec:resultados-estadios} traz um estudo de caso sobre mudanças de
+\refsec{sec:resultados-estadios} traz um estudo de caso sobre mudanças de
 sede.
 
 \section{Magnitude da Vantagem do Mandante}\label{sec:res-magnitude}
 
 No recorte estudado, 44,33\% das partidas terminaram com vitória do mandante,
 contra 31,99\% de vitórias do visitante e 23,68\% de empates. A
-Tabela~\ref{tab:testes} reúne os testes de hipótese aplicados.
+\reftab{tab:testes} reúne os testes de hipótese aplicados.
 
 \begin{table}[htb]
   \centering
@@ -28,7 +28,7 @@ Tabela~\ref{tab:testes} reúne os testes de hipótese aplicados.
   \fonte{Autoria própria (2026)}
 \end{table}
 
-A coluna $n$ da Tabela~\ref{tab:testes} traz dois tamanhos de amostra, e a
+A coluna $n$ da \reftab{tab:testes} traz dois tamanhos de amostra, e a
 diferença entre eles é deliberada. Os testes que tratam de pontos ou de simetria
 usam as 4.180 partidas do recorte. O teste binomial usa 3.190, porque a
 pergunta que ele responde é condicional: \emph{dado que a partida teve
@@ -38,7 +38,7 @@ proporção para baixo sem dizer nada sobre a assimetria entre vencer em casa e
 vencer fora. Os dois recortes se reconciliam de forma direta, já que
 $4.180 - 3.190 = 990$, que são os 23,68\% de empates informados acima.
 
-Conforme a Tabela~\ref{tab:testes}, o teste binomial condicionado aos jogos
+Conforme a \reftab{tab:testes}, o teste binomial condicionado aos jogos
 decididos indica que o mandante vence 58,09\% deles, com intervalo de confiança de 95\% entre 56,35\% e 59,81\%. A
 razão de chances correspondente é de 1,386, isto é, as chances de vitória do
 mandante são aproximadamente 39\% maiores do que as do visitante. O teste
@@ -47,8 +47,8 @@ partida, com intervalo entre 0,29 e 0,45.
 
 A significância estatística desses resultados é inequívoca. Cabe, entretanto,
 atenção à magnitude. O $d$ de Cohen associado à diferença de pontos é de 0,143
-(Tabela~\ref{tab:testes}), valor classificado como efeito pequeno segundo as faixas convencionais
-de~\citeonline{Cohen1988}. Os três primeiros testes da Tabela~\ref{tab:testes}
+(\reftab{tab:testes}), valor classificado como efeito pequeno segundo as faixas convencionais
+de~\citeonline{Cohen1988}. Os três primeiros testes da \reftab{tab:testes}
 produzem p-valores da ordem de $10^{-20}$, próximos entre si mas distintos, o
 que é consequência direta do tamanho da amostra e não de os testes medirem a
 mesma coisa. Com 4.180 partidas, p-valores
@@ -61,7 +61,7 @@ de magnitude moderada}.
 
 Uma questão correlata é se a vantagem do mandante decorre de maior eficiência na
 finalização ou de maior volume de oportunidades criadas. A
-Tabela~\ref{tab:conversao} apresenta a taxa de conversão de finalizações no alvo
+\reftab{tab:conversao} apresenta a taxa de conversão de finalizações no alvo
 em gols, calculada como a razão entre os totais do período.
 
 \begin{table}[htb]
@@ -73,9 +73,9 @@ em gols, calculada como a razão entre os totais do período.
   \fonte{Autoria própria (2026)}
 \end{table}
 
-Conforme a Tabela~\ref{tab:conversao}, as taxas são praticamente equivalentes,
+Conforme a \reftab{tab:conversao}, as taxas são praticamente equivalentes,
 com 32,58\% para mandantes e 31,75\% para visitantes, com intervalos de confiança que quase se sobrepõem. Em contrapartida,
-conforme apresentado na Seção~\ref{sec:res-temporal}, os mandantes produzem
+conforme apresentado na \refsec{sec:res-temporal}, os mandantes produzem
 sistematicamente mais finalizações no alvo e mais escanteios por partida. A
 evidência, portanto, aponta que \textbf{o Fator Casa manifesta-se como volume de
 oportunidades, e não como superioridade técnica na finalização de cada jogada
@@ -85,7 +85,7 @@ isolada}.
 
 Uma hipótese intuitiva sustenta que equipes de maior qualidade técnica
 dependeriam menos do mando de campo, por serem capazes de impor seu jogo também
-como visitantes. A Tabela~\ref{tab:faixa} e a Figura~\ref{fig:faixa} examinam
+como visitantes. A \reftab{tab:faixa} e a \reffig{fig:faixa} examinam
 essa hipótese segmentando as equipes pela posição final em cada temporada.
 
 \begin{table}[htb]
@@ -109,7 +109,7 @@ O resultado contraria a hipótese intuitiva. O gradiente é monotônico e aponta
 direção oposta. Equipes que terminam entre as seis primeiras colocadas obtêm
 vantagem de 0,450 ponto por partida ao jogar em casa, contra 0,349 das equipes
 intermediárias e 0,319 das seis últimas, todos os valores da
-Tabela~\ref{tab:faixa}. O mesmo ordenamento aparece em gols,
+\reftab{tab:faixa}. O mesmo ordenamento aparece em gols,
 finalizações no alvo e escanteios, o que reduz a possibilidade de o achado ser
 artefato de uma métrica específica.
 
@@ -119,7 +119,7 @@ restando-lhes apenas 1,270 ponto de margem até o máximo de três. As equipes d
 Z6 conquistam 0,719 ponto fora e dispõem de 2,281 pontos de margem. Dispondo de
 menos espaço para crescer, as equipes de maior qualidade ainda assim crescem
 mais ao atuar em seus domínios. Normalizando o ganho pela margem disponível,
-conforme a coluna de ganho relativo da Tabela~\ref{tab:clubes}, a diferença
+conforme a coluna de ganho relativo da \reftab{tab:clubes}, a diferença
 entre os grupos torna-se ainda mais acentuada.
 
 Esse achado tem implicação direta sobre a forma de operacionalizar o conceito de
@@ -129,7 +129,7 @@ operacionalização é problemática por duas razões. O grupo não é homogêne
 longo de um recorte de onze temporadas, e a comparação entre apenas dois grupos
 descarta a informação ordinal da classificação. Quando a comparação é refeita
 pela média do diferencial por clube, o grupo fixo apresenta 0,418 ponto contra
-0,366 dos demais, diferença não significativa (Tabela~\ref{tab:testes},
+0,366 dos demais, diferença não significativa (\reftab{tab:testes},
 $p = 0{,}351$), com intervalo de confiança compatível tanto com vantagem quanto
 com desvantagem. A segmentação por posição final, por acompanhar a variação de
 desempenho ao longo do tempo, revela a estrutura que a segmentação fixa não
@@ -137,7 +137,7 @@ captura.
 
 \subsection{Variação entre Clubes}\label{sec:res-clubes}
 
-A Tabela~\ref{tab:clubes} apresenta os clubes com maior diferencial no recorte,
+A \reftab{tab:clubes} apresenta os clubes com maior diferencial no recorte,
 restrita àqueles com pelo menos três temporadas disputadas.
 
 \begin{table}[htb]
@@ -154,7 +154,7 @@ presentes em todas as temporadas, e ocupam posições extremas do ranqueamento p
 efeito da variabilidade amostral, e não por característica real de desempenho.
 
 Entre os clubes com amostra suficiente, o diferencial varia de 0,614 ponto por
-partida, no extremo superior, a 0,120 no inferior. A Figura~\ref{fig:dispersao}
+partida, no extremo superior, a 0,120 no inferior. A \reffig{fig:dispersao}
 posiciona cada clube segundo seu desempenho nas duas condições de mando. A
 quase totalidade situa-se acima da linha de identidade, o que confirma que o
 fenômeno afeta praticamente todos os competidores, ainda que em intensidades
@@ -170,7 +170,7 @@ distintas.
 
 \section{Evolução Temporal}\label{sec:res-temporal}
 
-A Tabela~\ref{tab:evolucao} apresenta a evolução do diferencial de desempenho ao
+A \reftab{tab:evolucao} apresenta a evolução do diferencial de desempenho ao
 longo das onze temporadas, incluindo métricas de volume ofensivo e disciplinares.
 
 \begin{table}[htb]
@@ -182,14 +182,14 @@ longo das onze temporadas, incluindo métricas de volume ofensivo e disciplinare
   \fonte{Autoria própria (2026)}
 \end{table}
 
-Na coluna de diferencial da Tabela~\ref{tab:evolucao}, o valor oscila de forma
+Na coluna de diferencial da \reftab{tab:evolucao}, o valor oscila de forma
 expressiva entre temporadas, de um mínimo de $-0{,}071$ em 2020/21 a um máximo
 de $+0{,}616$ em 2016/17. A
 oscilação de uma temporada isolada, contudo, responde tanto ao Fator Casa
 quanto ao acaso do calendário daquele ano. Por isso a leitura de tendência
 apoia-se na média móvel de três temporadas, que suaviza essa variação.
 
-Acompanhada ano a ano na última coluna da Tabela~\ref{tab:evolucao}, a média
+Acompanhada ano a ano na última coluna da \reftab{tab:evolucao}, a média
 móvel conta a seguinte história. Ela parte de
 0,484 em 2017/18 e sobe a 0,516 em 2018/19, seu valor mais alto. A partir daí
 cai de forma contínua até o mínimo de 0,213 em 2021/22. Essa queda acompanha as
@@ -197,8 +197,8 @@ duas temporadas afetadas pela pandemia. Em seguida recupera-se parcialmente,
 alcançando 0,424 em 2023/24, e encerra o período em 0,324 na temporada 2025/26.
 O patamar recente é, portanto, inferior ao do início do recorte, mas a série não
 desce de forma contínua. Ela cai, volta a subir e se estabiliza abaixo do ponto
-de partida. As Figuras~\ref{fig:evolucao}
-e~\ref{fig:diferencial} apresentam, respectivamente, as séries de pontos de
+de partida. A \reffig{fig:evolucao} e a
+\reffig{fig:diferencial} apresentam, respectivamente, as séries de pontos de
 mandantes e visitantes e o diferencial entre elas.
 
 \begin{figure}[tbp]
@@ -223,7 +223,7 @@ todo o período. Os mandantes produzem, conforme a temporada, entre 0,46
 1,41 (2023/24) escanteio a mais por partida. O piso das
 finalizações no alvo ocorre justamente em 2020/21, a temporada de inversão do
 diferencial de pontos. A
-Figura~\ref{fig:volume} apresenta essa evolução.
+\reffig{fig:volume} apresenta essa evolução.
 
 \begin{figure}[tbp]
   \centering
@@ -233,24 +233,24 @@ Figura~\ref{fig:volume} apresenta essa evolução.
   \fonte{Autoria própria (2026)}
 \end{figure}
 
-A coluna de cartões amarelos da Tabela~\ref{tab:evolucao} merece destaque. Em
+A coluna de cartões amarelos da \reftab{tab:evolucao} merece destaque. Em
 todas as temporadas o mandante recebe menos cartões que o visitante, com diferencial que varia entre $-0{,}02$
 e $-0{,}42$. A exceção é justamente 2020/21, temporada em que o diferencial
 aproxima-se de zero ($-0{,}024$). Esse comportamento é retomado na
-Seção~\ref{sec:res-publico}.
+\refsec{sec:res-publico}.
 
 Cabe uma ressalva metodológica quanto à leitura de tendência. O diferencial bruto
 de pontos de uma temporada depende não apenas da magnitude do Fator Casa, mas
 também da distribuição de força entre os elencos daquele ano e do calendário
-efetivamente sorteado. A Seção~\ref{sec:res-modelo} retoma essa questão com uma
+efetivamente sorteado. A \refsec{sec:res-modelo} retoma essa questão com uma
 métrica que controla por esses fatores.
 
 \section{O Papel do Público}\label{sec:res-publico}
 
 A literatura trata o período de portões fechados como um experimento natural
-sobre o papel da torcida. A Tabela~\ref{tab:publico} apresenta o diferencial de
+sobre o papel da torcida. A \reftab{tab:publico} apresenta o diferencial de
 desempenho segundo o regime de público, classificado por data da partida
-conforme descrito na Seção~\ref{sec:regime-publico}.
+conforme descrito na \refsec{sec:regime-publico}.
 
 \begin{table}[htb]
   \centering
@@ -273,10 +273,10 @@ temporada 2019/20, com os mesmos elencos, o mesmo calendário e o mesmo
 regulamento, as 92 partidas disputadas sem público apresentaram diferencial de $+0{,}457$ ponto,
 contra $+0{,}438$ nas 288 partidas com público. A vantagem do mandante não
 diminuiu com a ausência de torcida. Foi, na verdade, ligeiramente maior. A
-diferença não é estatisticamente significativa (Tabela~\ref{tab:testes},
+diferença não é estatisticamente significativa (\reftab{tab:testes},
 $p = 0{,}952$).
 
-Na última linha da Tabela~\ref{tab:publico}, a inversão do Fator Casa
+Na última linha da \reftab{tab:publico}, a inversão do Fator Casa
 manifesta-se exclusivamente em 2020/21, temporada na qual o diferencial atinge
 $-0{,}119$ ponto. Essa constatação é relevante porque
 2020/21 diferiu das temporadas anteriores em mais aspectos do que a ausência de
@@ -287,10 +287,10 @@ contribuiu, suposição que o contraste de 2019/20 não corrobora.
 
 \subsection{A Separação entre os Mecanismos}\label{sec:res-arbitragem}
 
-A coluna de cartões amarelos da Tabela~\ref{tab:publico} permite uma distinção
+A coluna de cartões amarelos da \reftab{tab:publico} permite uma distinção
 que o diferencial de pontos, isoladamente, não permitiria.
 
-Na coluna de cartões amarelos da Tabela~\ref{tab:publico}, as partidas com
+Na coluna de cartões amarelos da \reftab{tab:publico}, as partidas com
 público mostram o mandante recebendo sistematicamente menos cartões que o
 visitante, com $-0{,}247$ em 2019/20 e $-0{,}215$ nas demais
 temporadas. Nas partidas sem público, essa vantagem desaparece, assumindo
@@ -320,18 +320,18 @@ público e nas partidas sem público daquela temporada. O que distingue os dois
 grupos é a presença de torcida, não o regime de arbitragem. O VAR, por outro
 lado, confunde-se de fato com a comparação entre temporadas, e esse é mais um
 motivo para não apoiar a conclusão no contraste entre 2019/20 e os anos
-anteriores. A Seção~\ref{sec:trabalhos-futuros} retoma o ponto.
+anteriores. A \refsec{sec:trabalhos-futuros} retoma o ponto.
 
 \section{Modelagem do Mando de Campo}\label{sec:res-modelo}
 
 As seções anteriores apoiaram-se em médias condicionais, que não controlam pela
 identidade dos adversários enfrentados. Esta seção apresenta os resultados do
-modelo de Poisson bivariado descrito na Seção~\ref{sec:met-dixon-coles}.
+modelo de Poisson bivariado descrito na \refsec{sec:met-dixon-coles}.
 
 Ajustado de uma só vez sobre as 4.180 partidas do recorte, o modelo estima um
 parâmetro de mando de $\gamma = 0{,}1967$, com intervalo de confiança de 95\%
 entre 0,1605 e 0,2329. Os valores por temporada constam da
-Tabela~\ref{tab:gamma}.
+\reftab{tab:gamma}.
 Em termos interpretáveis, jogar em casa está associado a um acréscimo de
 \textbf{21,7\% no número esperado de gols}, já descontada a qualidade do
 adversário. O parâmetro de correção estimado é $\rho = -0{,}0388$, negativo
@@ -344,7 +344,7 @@ verificação de consistência do ajuste.
 
 \subsection{Evolução do Parâmetro de Mando}\label{sec:res-gamma-temporal}
 
-A Tabela~\ref{tab:gamma} apresenta o parâmetro ajustado separadamente em cada
+A \reftab{tab:gamma} apresenta o parâmetro ajustado separadamente em cada
 temporada, com os respectivos intervalos de confiança.
 
 \begin{table}[htb]
@@ -364,7 +364,7 @@ temporada, com os respectivos intervalos de confiança.
   \fonte{Autoria própria (2026)}
 \end{figure}
 
-Na Tabela~\ref{tab:gamma}, duas temporadas apresentam intervalo de confiança
+Na \reftab{tab:gamma}, duas temporadas apresentam intervalo de confiança
 que contém o zero, isto é,
 nas quais não se pode rejeitar a hipótese de ausência de vantagem do mandante.
 São elas 2020/21, já discutida, e \textbf{2024/25}, com $\gamma = 0{,}0627$ e intervalo
@@ -372,7 +372,7 @@ entre $-0{,}0547$ e $0{,}1801$. O segundo caso não guarda relação com a pande
 e não se destacava com a mesma nitidez no diferencial bruto de pontos.
 
 A disponibilidade dos intervalos de confiança impõe cautela à leitura de
-tendência. Na mesma Tabela~\ref{tab:gamma}, os intervalos de quase todas as temporadas se
+tendência. Na mesma \reftab{tab:gamma}, os intervalos de quase todas as temporadas se
 sobrepõem, e a temporada 2022/23 ($\gamma = 0{,}2913$) situa-se no mesmo
 patamar de 2016/17 e 2017/18. O padrão compatível com os dados é o de \textbf{oscilação ampla em torno de um
 nível que se mantém, interrompida por duas quedas isoladas}. Não se observa, por
@@ -381,10 +381,10 @@ recentes retornam a valores já registrados no início do recorte.
 
 \subsection{Efeito do Público Controlado por Adversário}\label{sec:res-gamma-publico}
 
-O contraste descritivo da Seção~\ref{sec:res-publico} não controla pela força
+O contraste descritivo da \refsec{sec:res-publico} não controla pela força
 das equipes envolvidas, o que importa porque as partidas sem público de 2019/20
 correspondem às rodadas finais, com distribuição de confrontos distinta da
-temporada completa. A Tabela~\ref{tab:delta} apresenta a estimativa do
+temporada completa. A \reftab{tab:delta} apresenta a estimativa do
 deslocamento~$\delta$ do parâmetro de mando associado à ausência de público.
 
 \begin{table}[htb]
@@ -395,7 +395,7 @@ deslocamento~$\delta$ do parâmetro de mando associado à ausência de público.
   \fonte{Autoria própria (2026)}
 \end{table}
 
-Na Tabela~\ref{tab:delta}, dentro da temporada 2019/20, a estimativa é $\delta
+Na \reftab{tab:delta}, dentro da temporada 2019/20, a estimativa é $\delta
 = +0{,}0402$, com intervalo
 entre $-0{,}1505$ e $+0{,}2308$ e $p = 0{,}680$, de modo que não há efeito
 detectável.
@@ -416,12 +416,12 @@ praticamente a zero em 2020/21, e que a atribuição dessa redução especificam
 à ausência de torcida é uma inferência que o contraste intratemporada disponível
 não corrobora. Essa conclusão diverge de parte da literatura que tratou o
 episódio como isolamento limpo da variável público e, à luz da dissociação
-apresentada na Seção~\ref{sec:res-arbitragem}, sugere que o papel da torcida
+apresentada na \refsec{sec:res-arbitragem}, sugere que o papel da torcida
 opera preferencialmente sobre o comportamento da arbitragem.
 
 \section{Modelagem Preditiva}\label{sec:res-preditivo}
 
-A Tabela~\ref{tab:preditivo} apresenta o desempenho dos modelos preditivos sob
+A \reftab{tab:preditivo} apresenta o desempenho dos modelos preditivos sob
 validação temporal, agregado sobre as oito temporadas de teste, totalizando
 3.040 partidas.
 
@@ -445,7 +445,7 @@ validação temporal, agregado sobre as oito temporadas de teste, totalizando
 Três leituras merecem destaque.
 
 A primeira é que \textbf{o modelo estatístico superou os modelos de aprendizado
-de máquina}. Conforme a Tabela~\ref{tab:preditivo}, o modelo de Poisson bivariado obteve o
+de máquina}. Conforme a \reftab{tab:preditivo}, o modelo de Poisson bivariado obteve o
 menor \textit{log-loss} (0,9762) e o menor escore de Brier (0,5785), liderando em seis das oito
 temporadas avaliadas, com a regressão logística em posição próxima (0,9880).
 Esse resultado é coerente com a natureza do problema. O modelo de Poisson
@@ -456,20 +456,20 @@ esperada.
 
 A segunda é que \textbf{o modelo de \textit{gradient boosting} obteve desempenho
 inferior ao da frequência base} segundo o \textit{log-loss} (1,0807 contra 1,0669 na
-Tabela~\ref{tab:preditivo}), apesar de apresentar acurácia substancialmente
+\reftab{tab:preditivo}), apesar de apresentar acurácia substancialmente
 superior (50,66\% contra
 43,95\%). Essa combinação é característica de um modelo mal calibrado e
 constitui a justificativa empírica para a escolha de métricas discutida na
-Seção~\ref{sec:avaliacao}.
+\refsec{sec:avaliacao}.
 
 A terceira é que todos os modelos superam a heurística de prever sempre a
 vitória do mandante, que atinge 43,95\% de acurácia, contra 53,59\% do modelo de Poisson, ambos na
-Tabela~\ref{tab:preditivo}. O ganho é real, porém modesto, o que evidencia o teto de
+\reftab{tab:preditivo}. O ganho é real, porém modesto, o que evidencia o teto de
 previsibilidade característico da modalidade.
 
 \subsection{Análise de Calibração}\label{sec:res-calibracao}
 
-A Figura~\ref{fig:calibracao} compara, em faixas de probabilidade prevista, a
+A \reffig{fig:calibracao} compara, em faixas de probabilidade prevista, a
 frequência efetivamente observada de vitórias do mandante.
 
 \begin{figure}[tbp]
@@ -480,14 +480,14 @@ frequência efetivamente observada de vitórias do mandante.
   \fonte{Autoria própria (2026)}
 \end{figure}
 
-Na Figura~\ref{fig:calibracao}, o modelo de Poisson e a regressão logística
+Na \reffig{fig:calibracao}, o modelo de Poisson e a regressão logística
 situam-se próximos à diagonal, o que indica boa calibração. O modelo de \textit{gradient boosting}, por sua vez,
 apresenta desvio sistemático em ambos os extremos. Nas partidas às quais atribui
 94\% de probabilidade de vitória do mandante, a frequência observada é de 81\%;
 naquelas às quais atribui 6\%, o evento ocorre em 16\% dos casos.
 
 O comportamento é internamente consistente com as métricas da
-Tabela~\ref{tab:preditivo}. Ao deslocar as probabilidades em direção aos
+\reftab{tab:preditivo}. Ao deslocar as probabilidades em direção aos
 extremos, o modelo acerta mais frequentemente a classe mais provável, o que
 eleva a acurácia, e simultaneamente incorre em penalizações severas do
 \textit{log-loss} nas previsões confiantes e incorretas. Esse resultado ilustra,
@@ -508,9 +508,9 @@ clubes que mudaram de sede durante o período analisado.
 
 A análise exige recorte estendido, iniciado em 2009/10, pois o recorte principal
 não oferece linha de base anterior às mudanças. Conforme a
-Seção~\ref{sec:quebras}, métricas de finalização não são comparáveis através da
+\refsec{sec:quebras}, métricas de finalização não são comparáveis através da
 fronteira de 2013/14 e, por essa razão, foram omitidas da
-Tabela~\ref{tab:estadios}. O Brentford, que disputou a \textit{Premier League}
+\reftab{tab:estadios}. O Brentford, que disputou a \textit{Premier League}
 apenas a partir de 2021/22, já em sua nova sede, não possui período anterior e
 foi excluído da análise.
 
@@ -522,7 +522,7 @@ foi excluído da análise.
   \fonte{Autoria própria (2026)}
 \end{table}
 
-Na Tabela~\ref{tab:estadios}, o West Ham United apresentou redução expressiva,
+Na \reftab{tab:estadios}, o West Ham United apresentou redução expressiva,
 de $+0{,}648$ ponto por partida
 no Boleyn Ground para $+0{,}347$ no London Stadium, aproximadamente metade da
 vantagem anterior. O Tottenham Hotspur, por sua vez, manteve desempenho

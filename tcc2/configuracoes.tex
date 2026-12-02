@@ -58,6 +58,10 @@
   rulecolor=\color{corComentario!40},
   framesep=6pt,
   xleftmargin=20pt,
+  % A moldura é desenhada `framesep` para fora do corpo, e sem esta margem
+  % ela ultrapassava a margem direita do texto em cerca de 6pt. A banca
+  % apontou as listagens fora das margens.
+  xrightmargin=8pt,
   showstringspaces=false,
   breaklines=true,
   breakatwhitespace=true,
@@ -246,3 +250,19 @@
 \setcounter{topnumber}{3}
 \setcounter{bottomnumber}{2}
 \setcounter{totalnumber}{4}
+
+%% ####################################################
+%% Referências cruzadas inteiramente clicáveis
+%%
+%% Com "Capítulo~\ref{x}" o hyperref marca como link apenas o número: a área
+%% clicável tem a largura de um algarismo, e quem clica na palavra não vai a
+%% lugar nenhum. Foi o que a banca apontou. Os comandos abaixo embrulham o
+%% rótulo e o número no mesmo \hyperref, de modo que a expressão inteira vire
+%% o link. O \ref* interno evita link dentro de link.
+\newcommand{\refcap}[1]{\hyperref[#1]{Capítulo~\ref*{#1}}}
+\newcommand{\refsec}[1]{\hyperref[#1]{Seção~\ref*{#1}}}
+\newcommand{\reftab}[1]{\hyperref[#1]{Tabela~\ref*{#1}}}
+\newcommand{\refquad}[1]{\hyperref[#1]{Quadro~\ref*{#1}}}
+\newcommand{\reffig}[1]{\hyperref[#1]{Figura~\ref*{#1}}}
+\newcommand{\reflst}[1]{\hyperref[#1]{Listagem~\ref*{#1}}}
+\newcommand{\refeq}[1]{\hyperref[#1]{Equação~\ref*{#1}}}
