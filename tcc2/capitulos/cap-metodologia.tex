@@ -95,18 +95,18 @@ dados propaga-se ao texto por reexecução e recompilação, sem intervenção m
 
 O desenvolvimento ocorreu em Python~3, com as versões das bibliotecas fixadas em
 arquivo de dependências para assegurar que execuções futuras reproduzam os
-mesmos resultados. A Tabela~\ref{tab:bibliotecas} relaciona as bibliotecas
+mesmos resultados. O Quadro~\ref{quad:bibliotecas} relaciona as bibliotecas
 empregadas e sua função no trabalho.
 
-\begin{table}[htb]
+\begin{tabframed}[htb]
   \centering
   \caption{Bibliotecas empregadas e respectivas funções.}
-  \label{tab:bibliotecas}
+  \label{quad:bibliotecas}
   \small
-  \begin{tabular}{@{}llp{7.4cm}@{}}
-    \toprule
+  \begin{tabular}{|l|l|p{7.4cm}|}
+    \hline
     \textbf{Biblioteca} & \textbf{Versão} & \textbf{Função no trabalho} \\
-    \midrule
+    \hline
     pandas       & 3.0.5  & Estruturas tabulares, tratamento de ausentes e
                             transformações entre formatos \\
     NumPy        & 2.3.4  & Operações vetoriais sobre os arranjos de gols e
@@ -117,10 +117,10 @@ empregadas e sua função no trabalho.
                             comparação preditiva~\cite{Pedregosa2011} \\
     Matplotlib   & 3.10.7 & Geração das figuras em formato vetorial \\
     pytest       & 8.4.2  & Execução da suíte de testes automatizados \\
-    \bottomrule
+    \hline
   \end{tabular}
   \fonte{Autoria própria (2026)}
-\end{table}
+\end{tabframed}
 
 Cabe registrar o que \emph{não} foi delegado a biblioteca. O modelo de Poisson
 bivariado e o sistema de \textit{rating} Elo foram implementados integralmente
@@ -130,21 +130,21 @@ apenas os dois modelos de comparação.
 
 \subsection{Correspondência com as Fases do CRISP-DM}\label{sec:crisp-mapa}
 
-A Seção~\ref{sec:crisp-dm} apresentou o CRISP-DM em termos gerais. A
-Tabela~\ref{tab:crisp} explicita a correspondência entre cada fase do modelo de
+A Seção~\ref{sec:crisp-dm} apresentou o CRISP-DM em termos gerais. O
+Quadro~\ref{quad:crisp} explicita a correspondência entre cada fase do modelo de
 processo e os componentes que a implementam neste trabalho, de modo que a adoção
 da metodologia possa ser verificada no código, e não apenas declarada.
 
-\begin{table}[htb]
+\begin{tabframed}[htb]
   \centering
   \caption{Correspondência entre as fases do CRISP-DM e os componentes
     implementados.}
-  \label{tab:crisp}
+  \label{quad:crisp}
   \small
-  \begin{tabular}{@{}llp{6.2cm}@{}}
-    \toprule
+  \begin{tabular}{|l|l|p{4.3cm}|}
+    \hline
     \textbf{Fase} & \textbf{Componente} & \textbf{Procedimentos} \\
-    \midrule
+    \hline
     Entendimento do negócio & Capítulo~\ref{cap:introducao} &
       Formulação da pergunta de pesquisa e dos objetivos \\
     Entendimento dos dados & \texttt{coleta.py} &
@@ -161,10 +161,10 @@ da metodologia possa ser verificada no código, e não apenas declarada.
       escore de Brier e curvas de calibração \\
     Implantação & \texttt{scripts/}, \texttt{tabelas/}, \texttt{figuras/} &
       Pipeline reexecutável e publicação do código-fonte \\
-    \bottomrule
+    \hline
   \end{tabular}
   \fonte{Autoria própria (2026)}
-\end{table}
+\end{tabframed}
 
 O caráter iterativo do modelo manifestou-se de forma concreta: a fase de
 modelagem revelou que o procedimento de cálculo do erro padrão subestimava a
@@ -175,19 +175,19 @@ Seção~\ref{sec:met-dixon-coles}.
 \subsection{Verificação Automatizada e Reprodutibilidade}\label{sec:verificacao}
 
 O código é acompanhado de uma suíte de 81 testes automatizados, distribuídos por
-módulo conforme a Tabela~\ref{tab:testes-automatizados}. Os testes não se limitam a verificar
+módulo conforme o Quadro~\ref{quad:testes-automatizados}. Os testes não se limitam a verificar
 que as funções executam sem erro: parte deles constrói cenários sintéticos com
 resposta conhecida e exige que o procedimento a recupere.
 
-\begin{table}[htb]
+\begin{tabframed}[htb]
   \centering
   \caption{Distribuição dos testes automatizados por módulo.}
-  \label{tab:testes-automatizados}
+  \label{quad:testes-automatizados}
   \small
-  \begin{tabular}{@{}lrp{6.6cm}@{}}
-    \toprule
+  \begin{tabular}{|l|r|p{6.6cm}|}
+    \hline
     \textbf{Módulo} & \textbf{Casos} & \textbf{Comportamento fixado} \\
-    \midrule
+    \hline
     \texttt{preditivo}   & 25 & Ausência de vazamento, ordenação temporal e
                                 cálculo das métricas \\
     \texttt{preparacao}  & 16 & Formatos de data, descarte de registros nulos e
@@ -200,10 +200,10 @@ resposta conhecida e exige que o procedimento a recupere.
                                 validação estrutural \\
     \texttt{estatistica} &  8 & Testes de hipótese e intervalos por
                                 reamostragem \\
-    \bottomrule
+    \hline
   \end{tabular}
   \fonte{Autoria própria (2026)}
-\end{table}
+\end{tabframed}
 
 Dois testes merecem destaque por fixarem propriedades que erros silenciosos
 violariam. O primeiro, no módulo preditivo, altera o placar de uma partida e
@@ -279,19 +279,19 @@ volume total do recorte é, portanto, modesto: o esforço computacional do
 trabalho não reside no tamanho do conjunto, mas no seu tratamento, conforme
 exposto na Seção~\ref{sec:defeitos}.
 
-A Tabela~\ref{tab:colunas} agrupa as 22 colunas aproveitadas. A fonte
+O Quadro~\ref{quad:colunas} agrupa as 22 colunas aproveitadas. A fonte
 disponibiliza ainda dezenas de colunas com cotações de casas de apostas, não
 utilizadas neste recorte.
 
-\begin{table}[htb]
+\begin{tabframed}[htb]
   \centering
   \caption{Colunas dos arquivos originais, por grupo.}
-  \label{tab:colunas}
+  \label{quad:colunas}
   \small
-  \begin{tabular}{@{}lp{9.0cm}@{}}
-    \toprule
+  \begin{tabular}{|l|p{9.0cm}|}
+    \hline
     \textbf{Grupo} & \textbf{Colunas} \\
-    \midrule
+    \hline
     Identificação & \texttt{Date}, \texttt{HomeTeam}, \texttt{AwayTeam},
                     \texttt{Referee} \\
     Placar        & \texttt{FTHG}, \texttt{FTAG}, \texttt{FTR},
@@ -299,10 +299,10 @@ utilizadas neste recorte.
     Finalizações  & \texttt{HS}, \texttt{AS}, \texttt{HST}, \texttt{AST} \\
     Demais estatísticas & \texttt{HC}, \texttt{AC}, \texttt{HF}, \texttt{AF},
                           \texttt{HY}, \texttt{AY}, \texttt{HR}, \texttt{AR} \\
-    \bottomrule
+    \hline
   \end{tabular}
   \fonte{Autoria própria (2026)}
-\end{table}
+\end{tabframed}
 
 Além das 11 temporadas do recorte principal, foram coletadas as seis temporadas
 anteriores, de 2009/10 a 2014/15, empregadas exclusivamente na verificação de
@@ -350,19 +350,19 @@ possível responder aos objetivos específicos da pesquisa.
 
 A inspeção dos arquivos revelou quatro defeitos capazes de corromper a análise
 sem produzir mensagem de erro. Cada procedimento de tratamento descrito adiante
-responde a um defeito observado, e não à aplicação genérica de boas práticas. A
-Tabela~\ref{tab:defeitos} os sintetiza.
+responde a um defeito observado, e não à aplicação genérica de boas práticas. O
+Quadro~\ref{quad:defeitos} os sintetiza.
 
-\begin{table}[htb]
+\begin{tabframed}[htb]
   \centering
   \caption{Defeitos identificados nos dados e respectivo tratamento.}
-  \label{tab:defeitos}
+  \label{quad:defeitos}
   \small
-  \begin{tabular}{@{}p{3.1cm}p{4.4cm}p{4.8cm}@{}}
-    \toprule
+  \begin{tabular}{|p{3.1cm}|p{4.4cm}|p{4.8cm}|}
+    \hline
     \textbf{Defeito} & \textbf{Consequência se ignorado} &
       \textbf{Tratamento adotado} \\
-    \midrule
+    \hline
     Três formatos de data no mesmo acervo &
       Conversão silenciosa de 380 partidas para valor nulo. Com inferência de
       dia à frente do mês, datas no padrão ISO são lidas de forma incorreta &
@@ -383,13 +383,13 @@ Tabela~\ref{tab:defeitos} os sintetiza.
       Comparação histórica de uma variável cuja definição mudou &
       Rotina de detecção de quebra de série e restrição explícita do intervalo
       comparável (Seção~\ref{sec:quebras}) \\
-    \bottomrule
+    \hline
   \end{tabular}
   \fonte{Autoria própria (2026)}
-\end{table}
+\end{tabframed}
 
-A Listagem~\ref{lst:datas} apresenta o trecho que resolve o primeiro defeito da
-Tabela~\ref{tab:defeitos}. Cada formato é aplicado apenas às linhas que casam
+A Listagem~\ref{lst:datas} apresenta o trecho que resolve o primeiro defeito do
+Quadro~\ref{quad:defeitos}. Cada formato é aplicado apenas às linhas que casam
 com ele, e a conversão final ocorre uma única vez, de modo que o tipo da coluna
 não dependa de qual formato apareceu primeiro.
 
@@ -491,20 +491,20 @@ comparações.
 
 Concluída a preparação, o processamento persiste dois conjuntos. O primeiro
 reúne as 4.180 partidas em 29 colunas: as 22 originais e as sete derivadas
-relacionadas na Tabela~\ref{tab:derivadas}. O segundo contém as tabelas de
+relacionadas no Quadro~\ref{quad:derivadas}. O segundo contém as tabelas de
 classificação, com 220 registros, correspondentes a 11 temporadas de 20 clubes.
 O formato longo descrito na Seção~\ref{sec:formato-longo}, utilizado nas
 agregações por clube, possui 8.360 observações.
 
-\begin{table}[htb]
+\begin{tabframed}[htb]
   \centering
   \caption{Variáveis derivadas na etapa de preparação.}
-  \label{tab:derivadas}
+  \label{quad:derivadas}
   \small
-  \begin{tabular}{@{}lp{8.3cm}@{}}
-    \toprule
+  \begin{tabular}{|l|p{7.2cm}|}
+    \hline
     \textbf{Variável} & \textbf{Definição} \\
-    \midrule
+    \hline
     \texttt{pts\_mandante}, \texttt{pts\_visitante} &
       Pontos pela regra oficial, 3 para vitória e 1 para empate \\
     \texttt{saldo\_mandante} &
@@ -517,10 +517,10 @@ agregações por clube, possui 8.360 observações.
     \texttt{mandante\_big\_six}, \texttt{visitante\_big\_six} &
       Pertencimento ao grupo de referência, usado no contraste do
       Capítulo~\ref{cap:resultados} \\
-    \bottomrule
+    \hline
   \end{tabular}
   \fonte{Autoria própria (2026)}
-\end{table}
+\end{tabframed}
 
 A distribuição das partidas entre os regimes de público é desigual, o que
 condiciona a análise do Capítulo~\ref{cap:resultados}: 3.708 partidas ocorreram
