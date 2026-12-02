@@ -61,10 +61,11 @@ em vez de tratá-los como um bloco único.
 
 Um dos momentos mais singulares para o estudo do Fator Casa ocorreu durante a
 pandemia de COVID-19. As restrições sanitárias forçaram a realização de partidas
-com portões fechados, conhecidos na Europa como \textit{ghost games}.
+com portões fechados, conhecidos na Europa como \textit{ghost
+games}~\cite{Fischer2021}.
 
-Pesquisas como a de \citeonline{Fischer2021} aproveitaram esse cenário de
-isolamento para testar empiricamente o peso real da torcida. Isolar essa variável
+Pesquisas como a de \citeonline{Fischer2021} aproveitaram esse período para
+testar empiricamente o peso real da torcida. Isolar essa variável
 permitiu comparar o desempenho das equipes em condições anteriormente
 impossíveis de observar, o que levou parte da literatura a tratar o episódio como
 um experimento natural.
@@ -73,7 +74,8 @@ Cabe, entretanto, uma ressalva metodológica que orienta a análise conduzida ne
 trabalho. A temporada 2020/21 não se diferenciou das anteriores apenas pela
 ausência de público. Houve também encurtamento da pré-temporada, congestionamento
 de calendário, alteração no número de substituições permitidas por partida e
-desfalques frequentes por jogadores infectados ou em isolamento preventivo.
+desfalques frequentes por jogadores infectados ou em isolamento
+preventivo~\cite{Wunderlich2021}.
 Comparações entre temporadas, portanto, confundem o efeito da torcida com o
 efeito de todas as demais mudanças ocorridas simultaneamente. Contrastes
 construídos \textit{dentro} de uma mesma temporada, quando disponíveis, oferecem
@@ -122,7 +124,8 @@ avança de forma incremental em vez de percorrer as fases uma única vez.
   \fonte{Adaptado de \citeonline{Chapman2000}}
 \end{figure}
 
-Uma característica central do CRISP-DM é seu caráter iterativo. As fases não
+Uma característica central do CRISP-DM é seu caráter
+iterativo~\cite{Chapman2000}. As fases não
 constituem uma sequência linear, e descobertas feitas em etapas avançadas
 frequentemente exigem o retorno a etapas anteriores. Esse aspecto é
 particularmente relevante neste trabalho, no qual a fase de modelagem revelou
@@ -133,8 +136,9 @@ descrito no Capítulo~\ref{cap:metodologia}.
 
 O CRISP-DM descreve quais fases um projeto de mineração de dados percorre, mas
 não diz como escrever o programa que as executa. Essa lacuna não é um detalhe de
-implementação. Em um trabalho quantitativo, o código é o instrumento de medida, e
-um resultado só vale o quanto vale o programa que o produziu. Esta seção reúne as
+implementação. Em um trabalho quantitativo, o código é o instrumento de medida,
+de modo que a confiabilidade do resultado não excede a do programa que o
+produziu~\cite{Sandve2013,Wilson2014}. Esta seção reúne as
 práticas de engenharia de software que fundamentam as decisões técnicas descritas
 no Capítulo~\ref{cap:metodologia}.
 
@@ -151,7 +155,8 @@ A segunda regra merece destaque por ser a mais violada. Uma planilha editada à
 mão, um valor copiado de uma saída de terminal para o texto ou um filtro
 aplicado uma única vez em uma sessão interativa são operações que não deixam
 registro. O resultado continua correto, mas deixa de ser verificável, porque
-ninguém, nem o próprio autor meses depois, consegue refazer o caminho.
+ninguém, nem o próprio autor meses depois, consegue refazer o
+caminho~\cite{Sandve2013}.
 
 \citeonline{Wilson2014} chegam a recomendações convergentes a partir da
 experiência de ensino de computação a pesquisadores. Entre as práticas que
@@ -172,7 +177,7 @@ configuração e monitoramento. Os autores denominam dívida técnica oculta ao
 custo que essa camada acumula quando é tratada como código acessório.
 
 Entre os padrões problemáticos que descrevem está o que chamam de emaranhado de
-pipelines, situação em que as etapas de preparação crescem por acréscimo, sem
+pipelines~\cite{Sculley2015}, situação em que as etapas de preparação crescem por acréscimo, sem
 fronteiras definidas, até que nenhuma delas possa ser alterada ou testada
 isoladamente. O trabalho conduzido em um único arquivo interativo, no qual
 coleta, transformação e análise se misturam, é a forma que esse emaranhado
@@ -180,7 +185,7 @@ assume em contexto acadêmico.
 
 A resposta recomendada é separar as etapas por fronteiras explícitas, de modo que
 cada uma possa ser verificada por conta própria e que a saída de uma seja a
-entrada bem definida da seguinte. É essa a organização adotada na
+entrada bem definida da seguinte~\cite{Sculley2015}. É essa a organização adotada na
 Seção~\ref{sec:camadas}.
 
 \subsection{Verificação de Software Científico}\label{sec:teste-cientifico}
@@ -203,7 +208,7 @@ erro padrão.
 
 A segunda é o teste de propriedades, ou relações metamórficas, em que não se
 verifica o valor da saída, mas uma relação que ela deve obedecer quando a
-entrada é modificada de forma controlada. A trava contra vazamento descrita na
+entrada é modificada de forma controlada~\cite{Kanewala2014}. A trava contra vazamento descrita na
 Seção~\ref{sec:met-preditivo} pertence a essa categoria. Ela não afirma qual
 deveria ser o valor de cada variável explicativa. Afirma apenas que alterar o
 placar de uma partida não pode alterar as variáveis daquela mesma partida, o que
@@ -214,7 +219,7 @@ placar de uma partida não pode alterar as variáveis daquela mesma partida, o q
 Análises descritivas do mando de campo baseiam-se em médias condicionais, como a
 média de pontos conquistados em casa e fora. Essa abordagem possui uma limitação
 estrutural, porque não controla pela identidade dos adversários enfrentados em
-cada condição. O diferencial observado para um clube mistura, de forma
+cada condição~\cite{Pollard2006}. O diferencial observado para um clube mistura, de forma
 indistinguível, a vantagem efetivamente atribuível ao mando e as características
 do calendário que lhe coube.
 
@@ -254,14 +259,15 @@ esperados.
 
 A previsão de resultados de futebol é, por natureza, um problema probabilístico.
 O interesse não está em afirmar categoricamente qual equipe vencerá, mas em
-atribuir probabilidades às três possibilidades de resultado. Essa característica
+atribuir probabilidades às três possibilidades de
+resultado~\cite{DixonColes1997}. Essa característica
 tem consequências diretas sobre a escolha das métricas de avaliação.
 
 A acurácia, métrica mais intuitiva, é insuficiente nesse contexto por duas
 razões. Primeiro, ela ignora a confiança associada a cada previsão, tratando
 igualmente um acerto obtido com 51\% de probabilidade e outro obtido com 95\%.
 Segundo, em um problema no qual uma das classes é majoritária, a acurácia pode
-ser elevada sem que o modelo agregue informação útil.
+ser elevada sem que o modelo agregue informação útil~\cite{GneitingRaftery2007}.
 
 Por esse motivo, adotam-se regras de pontuação próprias (\textit{strictly proper
 scoring rules}), que são minimizadas quando o modelo reporta suas probabilidades
@@ -273,7 +279,8 @@ resultado.
 
 Complementarmente, a \textbf{calibração} de um modelo pode ser avaliada
 agrupando-se as previsões em faixas de probabilidade e comparando, em cada faixa,
-a probabilidade média prevista com a frequência observada do evento. Um modelo
+a probabilidade média prevista com a frequência observada do
+evento~\cite{GneitingRaftery2007}. Um modelo
 bem calibrado produz pontos próximos à diagonal. Entre as partidas às quais
 atribui 70\% de chance de vitória do mandante, o mandante deve vencer
 aproximadamente 70\% das vezes.
@@ -299,7 +306,8 @@ inadvertidamente incorporada às variáveis explicativas~\cite{Kaufman2012}. Em
 previsão de resultados esportivos, o caso mais comum consiste em utilizar
 estatísticas da própria partida, tais como finalizações, escanteios e faltas,
 que só passam a existir após o apito final. Modelos construídos dessa forma exibem
-desempenho artificialmente elevado e não possuem validade preditiva.
+desempenho artificialmente elevado e não possuem validade
+preditiva~\cite{Kaufman2012}.
 
 Relacionado a esse risco está o procedimento de validação. Em dados com estrutura
 temporal, a partição aleatória entre treino e teste permite que o modelo seja

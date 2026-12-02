@@ -186,7 +186,68 @@ As Listagens 2 e 3 estouram a margem do documento.
     parte superior" (Avaliador 2, nº 2 e 3);
   * "os arquivos os arquivos" duplicado, na metodologia (Avaliador 1, p. 26).
 
+### Feito em 02/12/2026, segunda rodada
+
+Depois da defesa, com a lista consolidada que a banca passou.
+
+* **Folha de aprovação.** Data da defesa e os três signatários. Titulação do
+  orientador corrigida para Mestrado, aqui e na folha de rosto.
+* **Seção B, referências.** As 15 notas de "falta citação" foram atendidas.
+  Quatorze usam referências que já estavam na bibliografia e ficaram sem
+  chamada no ponto certo. Só uma exigiu fonte nova: a verossimilhança
+  perfilada, agora com Venzon e Moolgavkar (1988).
+* **Seção E, título repetido.** Onze figuras perdem o título interno. Fica o
+  volume_ofensivo, cujo texto do topo rotula os dois painéis.
+* **Seção F, figura no meio do parágrafo.** As doze figuras passam de `[htb]`
+  para `[tbp]`, e os limites de flutuante foram afrouxados para que não
+  migrem para longe da citação.
+* **"Margem de erro para cada item".** Seção nova na conclusão, reunindo os
+  intervalos e separando as estimativas estreitas daquelas cujo intervalo
+  contém o zero.
+* **Jargões de IA.** Além dos travessões e dois-pontos da primeira rodada,
+  oito expressões de preenchimento reescritas.
+* **Cleber, anel do CRISP-DM.** Fechado. Eram quatro arcos de 70 graus com
+  vãos de 20; agora são quatro de 90 que se encostam.
+* **Cleber, p-valores iguais.** Não eram. O formatador arredondava os três
+  para `<10^-19`. Agora sai a mantissa: 3,2, 6,5 e 2,1 vezes 10⁻²⁰.
+* **Cleber, 3190 × 4180.** Explicado no texto. São os 990 empates, que o
+  teste binomial condicional deixa de fora.
+* **Cleber, VAR.** Estreou em 2019/20, a mesma temporada das primeiras
+  partidas sem público. Entra nos resultados, nas limitações e nos trabalhos
+  futuros, com a fonte da liga.
+* **Cleber, juntar as equações.** Entra nos trabalhos futuros.
+
 ### Em aberto
 
-Tudo o mais: seções B, D, E, F, G, H, I e J do Avaliador 1, e os itens 1 e
-4 a 18 do Avaliador 2.
+Do Avaliador 1:
+
+* **D, conceitos e siglas em nota de rodapé.** `pipeline`, `p-valores`,
+  `TCC`, `notebook`, `CSV`, `bootstrap`, `SHA-256` e `L-BFGS-B`. Pede o
+  significado na primeira ocorrência, no idioma original e traduzido, com
+  referência.
+* **G, referência cruzada clicável.** "Capítulo 2" a "Capítulo 5" na
+  organização do trabalho, hoje texto solto.
+* **H, itálico** em `pipeline`, nas três ocorrências.
+* **I, listagens fora das margens**, nas Listagens 2 e 3.
+* **J**, os individuais ainda não tratados: o resumo precisa cobrir também a
+  revisão da literatura, e não só os resultados; o abstract acompanha; "única
+  alteração do período" na página 11 pede que se citem as outras; a conclusão
+  generaliza além da Premier League.
+* Separar o reajuste em blocos da Figura 3 como figura própria.
+
+Do Avaliador 2:
+
+* Nº 1, riscar "decididas" no resumo. **Não aplicado de propósito**, pelo
+  motivo registrado acima: sem a palavra a frase fica incorreta.
+* Nº 4, "ver a citação PREMIER LEAGUE, 2024". A entrada existe e a chamada
+  compila. Não está claro o que ele quer, e vale perguntar: pode ser o
+  formato, pode ser que a fonte seja fraca para a afirmação de superlativo
+  que sustenta.
+* Nº 5, acrescentar "clubes com menor torcida" à lista de mecanismos.
+* Nº 9, explicar `df` na Listagem 1.
+* Nº 10, margens da tabela da página 24.
+* Nº 11, "uma temporada?" no bloco de teste da Figura 3.
+* Nº 14, ausência do Manchester City na tabela de maiores diferenciais.
+* Nº 15, identificar o outlier da Figura 5.
+* Nº 16, outras causas da oscilação: investimentos, lesões, transferências,
+  eventos climáticos.
