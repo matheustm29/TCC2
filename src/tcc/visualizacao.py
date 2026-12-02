@@ -120,7 +120,8 @@ def evolucao_pontos(evolucao, janela: int = 3) -> plt.Figure:
             markeredgecolor=SUPERFICIE, markeredgewidth=1.5,
         )
 
-    ax.set_title("Média de pontos por jogo: mandantes e visitantes")
+    # Sem título dentro da figura: a legenda do LaTeX já o traz, e a
+    # repetição foi apontada na banca.
     ax.set_xlabel("Temporada")
     ax.set_ylabel("Pontos por jogo")
     ax.legend(loc="lower left")
@@ -150,7 +151,6 @@ def diferencial_por_temporada(evolucao) -> plt.Figure:
             fontsize=8.5, color=TINTA_SECUNDARIA,
         )
 
-    ax.set_title("Diferencial de pontos por jogo (mandante − visitante)")
     ax.set_xlabel("Temporada")
     ax.set_ylabel("Diferença de pontos")
     ax.grid(axis="x", visible=False)
@@ -174,7 +174,6 @@ def fator_casa_por_faixa(por_faixa) -> plt.Figure:
             f"{valor:.3f}", va="center", fontsize=9.5, color=TINTA_SECUNDARIA,
         )
 
-    ax.set_title("Vantagem do mandante por faixa de posição final")
     ax.set_xlabel("Diferencial de pontos por jogo (casa − fora)")
     ax.grid(axis="y", visible=False)
     ax.invert_yaxis()
@@ -256,7 +255,6 @@ def dispersao_casa_fora(por_time) -> plt.Figure:
             fontsize=8.5, color=TINTA_SECUNDARIA,
         )
 
-    ax.set_title("Desempenho em casa e fora, por clube")
     ax.set_xlabel("Pontos por jogo como visitante")
     ax.set_ylabel("Pontos por jogo como mandante")
     ax.legend(loc="upper left")
@@ -282,7 +280,6 @@ def contraste_publico(contraste) -> plt.Figure:
             fontsize=9.5, color=TINTA_SECUNDARIA,
         )
 
-    ax.set_title("Vantagem do mandante por regime de público")
     ax.set_xlabel("Diferencial de pontos por jogo (casa − fora)")
     ax.grid(axis="y", visible=False)
     ax.invert_yaxis()
@@ -312,7 +309,6 @@ def mando_ajustado_por_temporada(por_temporada) -> plt.Figure:
     ax.axhline(0, color=VERMELHO, linewidth=1.2, linestyle="--",
                label="Ausência de vantagem")
 
-    ax.set_title("Vantagem do mandante ajustada por força do adversário (γ)")
     ax.set_xlabel("Temporada")
     ax.set_ylabel("γ — log da razão de gols")
     ax.legend(loc="lower left")
@@ -342,7 +338,6 @@ def desempenho_preditivo(resumo) -> plt.Figure:
             va="center", fontsize=9, color=TINTA_SECUNDARIA,
         )
 
-    ax.set_title("Desempenho preditivo — validação temporal")
     ax.set_xlabel("Log-loss (menor é melhor)")
     ax.grid(axis="y", visible=False)
     ax.margins(x=0.30)
@@ -369,7 +364,6 @@ def calibracao(curvas) -> plt.Figure:
             markeredgecolor=SUPERFICIE, markeredgewidth=1.2, zorder=3,
         )
 
-    ax.set_title("Calibração — vitória do mandante")
     ax.set_xlabel("Probabilidade prevista")
     ax.set_ylabel("Frequência observada")
     ax.legend(loc="upper left")
@@ -474,7 +468,6 @@ def arquitetura_pipeline() -> plt.Figure:
         ax.plot([x, x], [0.13, 0.885 + h], color=EIXO, linewidth=0.8,
                 linestyle=(0, (3, 3)), zorder=1)
 
-    ax.set_title("Organização do processamento", pad=14)
     return fig
 
 
@@ -512,8 +505,6 @@ def validacao_temporal(temporadas_teste=None, por_temporada: int = 380,
     ax.set_xticklabels([_rotular_temporada(t) for t in todas],
                        fontsize=7.5, rotation=45, ha="right")
     ax.tick_params(length=0)
-    ax.set_title("Validação temporal: a janela de treino só olha para trás",
-                 pad=10)
 
     from matplotlib.patches import Patch
     # canto superior direito: as barras crescem para baixo, então sobra espaço lá
@@ -594,12 +585,15 @@ def crisp_dm() -> plt.Figure:
     liga("avaliacao", "negocio")
 
     # anel externo: o processo inteiro se repete, no sentido das fases
+    # Quatro arcos de 90 graus, encostando um no outro: o anel fecha. Com os
+    # 70 graus anteriores sobravam vaos de 20 graus, e a banca leu o ciclo
+    # como interrompido depois da implantação.
     raio = 0.470
     for inicio in (100, 10, -80, -170):
-        angulos = np.radians(np.linspace(inicio, inicio - 70, 90))
+        angulos = np.radians(np.linspace(inicio, inicio - 90, 120))
         ax.plot(0.5 + raio * np.cos(angulos), 0.5 + raio * np.sin(angulos),
                 color=AZUL, linewidth=1.6, solid_capstyle="round", zorder=1)
-        a1, a2 = np.radians(inicio - 69), np.radians(inicio - 70)
+        a1, a2 = np.radians(inicio - 89), np.radians(inicio - 90)
         ax.annotate(
             "", xytext=(0.5 + raio * np.cos(a1), 0.5 + raio * np.sin(a1)),
             xy=(0.5 + raio * np.cos(a2), 0.5 + raio * np.sin(a2)),
@@ -608,5 +602,4 @@ def crisp_dm() -> plt.Figure:
             zorder=1,
         )
 
-    ax.set_title("As seis fases do CRISP-DM", pad=12)
     return fig
