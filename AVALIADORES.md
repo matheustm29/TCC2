@@ -162,3 +162,31 @@ As Listagens 2 e 3 estouram a margem do documento.
 * **Travessões (Avaliador 1).** O orientador já tinha pedido linguagem mais
   simples e menos travessão no Capítulo 3.5. O pedido é coerente, mas vale
   decidir se a troca é feita em todo o texto ou só nos trechos marcados.
+
+---
+
+## Estado
+
+### Feito em 02/12/2026
+
+* **Seção A, quadros.** Tabelas 1 a 6 convertidas no float `tabframed`, com
+  moldura fechada nas laterais. Lista de Quadros no pré-texto. Tabelas de
+  resultados renumeradas de 7-16 para 1-10, conferido contra as anotações.
+* **Seção C, travessões.** As 14 ocorrências, em 8 construções, reescritas em
+  todo o texto, e não só nos trechos marcados. Zero travessões de prosa
+  restantes. Os `---` que sobram são marcadores de "sem valor" em células de
+  tabela geradas por script.
+* **Dois-pontos no meio de frase.** A anotação 4 do Avaliador 1, no resumo,
+  marca um dois-pontos com a mesma observação dos travessões. Varridos os
+  cinco capítulos mais o resumo e o abstract: 58 reescritos. Os 10 que
+  permanecem abrem lista ou equação, uso corrente e não assinalado.
+* **Arrastados junto**, por estarem nas mesmas frases:
+  * "por cento" vira `\%` no resumo e no abstract (Avaliador 1, p. 4);
+  * "da parte de baixo para a parte de cima" vira "da parte inferior para a
+    parte superior" (Avaliador 2, nº 2 e 3);
+  * "os arquivos os arquivos" duplicado, na metodologia (Avaliador 1, p. 26).
+
+### Em aberto
+
+Tudo o mais: seções B, D, E, F, G, H, I e J do Avaliador 1, e os itens 1 e
+4 a 18 do Avaliador 2.

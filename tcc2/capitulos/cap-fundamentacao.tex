@@ -51,7 +51,7 @@ sustentam esse comportamento incluem:
 \end{itemize}
 
 Essa distinção entre mecanismos é relevante para o presente trabalho. Os quatro
-fatores produzem assinaturas empíricas distintas: o viés de arbitragem deve
+fatores produzem assinaturas empíricas distintas. O viés de arbitragem deve
 manifestar-se em cartões e faltas, ao passo que a familiaridade com o ambiente e
 a logística afetam diretamente o volume de ações ofensivas. A análise conjunta
 dessas métricas permite, portanto, discriminar parcialmente entre os mecanismos,
@@ -71,7 +71,7 @@ um experimento natural.
 
 Cabe, entretanto, uma ressalva metodológica que orienta a análise conduzida neste
 trabalho. A temporada 2020/21 não se diferenciou das anteriores apenas pela
-ausência de público: houve também encurtamento da pré-temporada, congestionamento
+ausência de público. Houve também encurtamento da pré-temporada, congestionamento
 de calendário, alteração no número de substituições permitidas por partida e
 desfalques frequentes por jogadores infectados ou em isolamento preventivo.
 Comparações entre temporadas, portanto, confundem o efeito da torcida com o
@@ -122,7 +122,7 @@ avança de forma incremental em vez de percorrer as fases uma única vez.
   \fonte{Adaptado de \citeonline{Chapman2000}}
 \end{figure}
 
-Uma característica central do CRISP-DM é seu caráter iterativo: as fases não
+Uma característica central do CRISP-DM é seu caráter iterativo. As fases não
 constituem uma sequência linear, e descobertas feitas em etapas avançadas
 frequentemente exigem o retorno a etapas anteriores. Esse aspecto é
 particularmente relevante neste trabalho, no qual a fase de modelagem revelou
@@ -143,7 +143,7 @@ no Capítulo~\ref{cap:metodologia}.
 Reprodutibilidade, no contexto computacional, significa que outra pessoa, de
 posse do código e dos dados, obtém os mesmos números. \citeonline{Sandve2013}
 formulam o problema em dez regras práticas, das quais quatro orientam
-diretamente este trabalho: registrar como cada resultado foi produzido, evitar
+diretamente este trabalho. São elas registrar como cada resultado foi produzido, evitar
 manipulação manual de dados, guardar a versão exata de cada programa externo
 utilizado e manter o código sob controle de versão.
 
@@ -187,7 +187,7 @@ Seção~\ref{sec:camadas}.
 
 Testar software científico apresenta uma dificuldade que software comercial
 raramente enfrenta. \citeonline{Kanewala2014}, em revisão sistemática da
-literatura da área, identificam o chamado problema do oráculo: quando o programa
+literatura da área, identificam o chamado problema do oráculo. Quando o programa
 é escrito justamente para calcular algo que ninguém conhece de antemão, não
 existe resposta esperada contra a qual comparar a saída. Afirmar que um
 estimador está correto exige, portanto, estratégia diferente da simples
@@ -213,8 +213,8 @@ placar de uma partida não pode alterar as variáveis daquela mesma partida, o q
 
 Análises descritivas do mando de campo baseiam-se em médias condicionais, como a
 média de pontos conquistados em casa e fora. Essa abordagem possui uma limitação
-estrutural: ela não controla pela identidade dos adversários enfrentados em cada
-condição. O diferencial observado para um clube mistura, de forma
+estrutural, porque não controla pela identidade dos adversários enfrentados em
+cada condição. O diferencial observado para um clube mistura, de forma
 indistinguível, a vantagem efetivamente atribuível ao mando e as características
 do calendário que lhe coube.
 
@@ -224,11 +224,11 @@ estimam simultaneamente a força de cada equipe e um parâmetro comum de mando.
 variáveis aleatórias de Poisson independentes, com médias determinadas por
 parâmetros de ataque e defesa específicos de cada clube.
 \citeonline{DixonColes1997} estenderam essa formulação em dois aspectos que se
-tornaram referência na área: a introdução de um fator de correção para a
+tornaram referência na área. O primeiro é um fator de correção para a
 dependência observada nos placares de baixa pontuação, nos quais o modelo de
-Poisson independente subestima a frequência de empates, e a ponderação temporal
-das observações, de modo que partidas mais recentes influenciem mais a estimativa
-da força atual de cada equipe.
+Poisson independente subestima a frequência de empates. O segundo é a ponderação
+temporal das observações, de modo que partidas mais recentes influenciem mais a
+estimativa da força atual de cada equipe.
 
 Na formulação de Dixon e Coles, para uma partida entre o mandante~$i$ e o
 visitante~$j$, os gols são modelados como variáveis de Poisson com médias:
@@ -244,7 +244,7 @@ ataque e de defesa de cada clube, $\mu$ é um termo comum de escala e $\gamma$ �
 parâmetro de mando de campo. Como $\gamma$ é estimado conjuntamente com as forças
 de todas as equipes, ele mede a vantagem do mandante já descontada a qualidade de
 quem enfrentou quem. Como as médias são escritas na forma exponencial, $\gamma$ atua de modo
-multiplicativo: a mesma equipe, diante do mesmo adversário, marca $e^{\gamma}$
+multiplicativo. A mesma equipe, diante do mesmo adversário, marca $e^{\gamma}$
 vezes mais gols jogando em casa do que jogando fora. A quantidade
 $e^{\gamma} - 1$ traduz esse fator em acréscimo percentual. Um valor de
 $\gamma = 0{,}20$, por exemplo, corresponde a cerca de 22\% mais gols
@@ -252,8 +252,8 @@ esperados.
 
 \section{Avaliação de Modelos Probabilísticos}\label{sec:avaliacao}
 
-A previsão de resultados de futebol é, por natureza, um problema probabilístico:
-o interesse não está em afirmar categoricamente qual equipe vencerá, mas em
+A previsão de resultados de futebol é, por natureza, um problema probabilístico.
+O interesse não está em afirmar categoricamente qual equipe vencerá, mas em
 atribuir probabilidades às três possibilidades de resultado. Essa característica
 tem consequências diretas sobre a escolha das métricas de avaliação.
 
@@ -274,7 +274,7 @@ resultado.
 Complementarmente, a \textbf{calibração} de um modelo pode ser avaliada
 agrupando-se as previsões em faixas de probabilidade e comparando, em cada faixa,
 a probabilidade média prevista com a frequência observada do evento. Um modelo
-bem calibrado produz pontos próximos à diagonal: entre as partidas às quais
+bem calibrado produz pontos próximos à diagonal. Entre as partidas às quais
 atribui 70\% de chance de vitória do mandante, o mandante deve vencer
 aproximadamente 70\% das vezes.
 
@@ -297,8 +297,8 @@ Um risco central em problemas preditivos é o vazamento de dados (\textit{data
 leakage}), situação em que informação indisponível no momento da previsão é
 inadvertidamente incorporada às variáveis explicativas~\cite{Kaufman2012}. Em
 previsão de resultados esportivos, o caso mais comum consiste em utilizar
-estatísticas da própria partida — como finalizações, escanteios e faltas — que
-só passam a existir após o apito final. Modelos construídos dessa forma exibem
+estatísticas da própria partida, tais como finalizações, escanteios e faltas,
+que só passam a existir após o apito final. Modelos construídos dessa forma exibem
 desempenho artificialmente elevado e não possuem validade preditiva.
 
 Relacionado a esse risco está o procedimento de validação. Em dados com estrutura
